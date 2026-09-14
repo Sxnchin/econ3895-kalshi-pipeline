@@ -1,0 +1,332 @@
+canonical_id,league,full_name,city,nickname,kalshi_codes,odds_api_name,aliases
+ARI,nfl,Arizona Cardinals,Arizona,Cardinals,ARI,Arizona Cardinals,ARI Cardinals|Arizona|Arizona Cardinals|Cardinals
+ATL,nfl,Atlanta Falcons,Atlanta,Falcons,ATL,Atlanta Falcons,ATL Falcons|Atlanta|Atlanta Falcons|Falcons
+BAL,nfl,Baltimore Ravens,Baltimore,Ravens,BAL,Baltimore Ravens,BAL Ravens|Baltimore|Baltimore Ravens|Ravens
+BUF,nfl,Buffalo Bills,Buffalo,Bills,BUF,Buffalo Bills,BUF Bills|Bills|Buffalo|Buffalo Bills
+CAR,nfl,Carolina Panthers,Carolina,Panthers,CAR,Carolina Panthers,CAR Panthers|Carolina|Carolina Panthers|Panthers
+CHI,nfl,Chicago Bears,Chicago,Bears,CHI,Chicago Bears,Bears|CHI Bears|Chicago|Chicago Bears
+CIN,nfl,Cincinnati Bengals,Cincinnati,Bengals,CIN,Cincinnati Bengals,Bengals|CIN Bengals|Cincinnati|Cincinnati Bengals
+CLE,nfl,Cleveland Browns,Cleveland,Browns,CLE,Cleveland Browns,Browns|CLE Browns|Cleveland|Cleveland Browns
+DAL,nfl,Dallas Cowboys,Dallas,Cowboys,DAL,Dallas Cowboys,Cowboys|DAL Cowboys|Dallas|Dallas Cowboys
+DEN,nfl,Denver Broncos,Denver,Broncos,DEN,Denver Broncos,Broncos|DEN Broncos|Denver|Denver Broncos
+DET,nfl,Detroit Lions,Detroit,Lions,DET,Detroit Lions,DET Lions|Detroit|Detroit Lions|Lions
+GB,nfl,Green Bay Packers,Green Bay,Packers,GB,Green Bay Packers,GB Packers|Green Bay|Green Bay Packers|Packers
+HOU,nfl,Houston Texans,Houston,Texans,HOU,Houston Texans,HOU Texans|Houston|Houston Texans|Texans
+IND,nfl,Indianapolis Colts,Indianapolis,Colts,IND,Indianapolis Colts,Colts|IND Colts|Indianapolis|Indianapolis Colts
+JAX,nfl,Jacksonville Jaguars,Jacksonville,Jaguars,JAC|JAX,Jacksonville Jaguars,JAC Jaguars|JAX Jaguars|Jacksonville|Jacksonville Jaguars|Jaguars
+KC,nfl,Kansas City Chiefs,Kansas City,Chiefs,KC,Kansas City Chiefs,Chiefs|KC Chiefs|Kansas City|Kansas City Chiefs
+LAC,nfl,Los Angeles Chargers,Los Angeles,Chargers,LAC,Los Angeles Chargers,Chargers|LAC Chargers|Los Angeles|Los Angeles Chargers
+LAR,nfl,Los Angeles Rams,Los Angeles,Rams,LAR|LA,Los Angeles Rams,LA Rams|LAR Rams|Los Angeles|Los Angeles Rams|Rams
+LV,nfl,Las Vegas Raiders,Las Vegas,Raiders,LV|OAK,Las Vegas Raiders,LV Raiders|Las Vegas|Las Vegas Raiders|OAK Raiders|Raiders
+MIA,nfl,Miami Dolphins,Miami,Dolphins,MIA,Miami Dolphins,Dolphins|MIA Dolphins|Miami|Miami Dolphins
+MIN,nfl,Minnesota Vikings,Minnesota,Vikings,MIN,Minnesota Vikings,MIN Vikings|Minnesota|Minnesota Vikings|Vikings
+NE,nfl,New England Patriots,New England,Patriots,NE,New England Patriots,NE Patriots|New England|New England Patriots|Patriots
+NO,nfl,New Orleans Saints,New Orleans,Saints,NO,New Orleans Saints,NO Saints|New Orleans|New Orleans Saints|Saints
+NYG,nfl,New York Giants,New York,Giants,NYG,New York Giants,Giants|NYG Giants|New York|New York Giants
+NYJ,nfl,New York Jets,New York,Jets,NYJ,New York Jets,Jets|NYJ Jets|New York|New York Jets
+PHI,nfl,Philadelphia Eagles,Philadelphia,Eagles,PHI,Philadelphia Eagles,Eagles|PHI Eagles|Philadelphia|Philadelphia Eagles
+PIT,nfl,Pittsburgh Steelers,Pittsburgh,Steelers,PIT,Pittsburgh Steelers,PIT Steelers|Pittsburgh|Pittsburgh Steelers|Steelers
+SEA,nfl,Seattle Seahawks,Seattle,Seahawks,SEA,Seattle Seahawks,SEA Seahawks|Seahawks|Seattle|Seattle Seahawks
+SF,nfl,San Francisco 49ers,San Francisco,49ers,SF,San Francisco 49ers,49ers|SF 49ers|San Francisco|San Francisco 49ers
+TB,nfl,Tampa Bay Buccaneers,Tampa Bay,Buccaneers,TB,Tampa Bay Buccaneers,Buccaneers|TB Buccaneers|Tampa Bay|Tampa Bay Buccaneers
+TEN,nfl,Tennessee Titans,Tennessee,Titans,TEN,Tennessee Titans,TEN Titans|Tennessee|Tennessee Titans|Titans
+WAS,nfl,Washington Commanders,Washington,Commanders,WAS|WSH,Washington Commanders,Commanders|WAS Commanders|WSH Commanders|Washington|Washington Commanders
+AC,ncaaf,Abilene Christian Wildcats,Abilene Christian,Wildcats,AC,Abilene Christian Wildcats,AC|Abilene Christian|Abilene Christian Wildcats
+AFA,ncaaf,Air Force Falcons,Air Force,Falcons,AFA,Air Force Falcons,AFA|Air Force|Air Force Falcons
+AKR,ncaaf,Akron Zips,Akron,Zips,AKR,Akron Zips,AKR|Akron|Akron Zips
+ALA,ncaaf,Alabama Crimson Tide,Alabama,Crimson Tide,ALA,Alabama Crimson Tide,ALA|Alabama|Alabama Crimson Tide
+ALBY,ncaaf,Albany,University at Albany,Albany,ALBY,Albany,ALBY|Albany|University at Albany
+ALCN,ncaaf,Alcorn State Braves,Alcorn St.,te Braves,ALCN,Alcorn State Braves,ALCN|Alcorn St.|Alcorn State Braves
+ALST,ncaaf,Alabama State Hornets,Alabama St.,te Hornets,ALST,Alabama State Hornets,ALST|Alabama St.|Alabama State Hornets
+APP,ncaaf,Appalachian State Mountaineers,Appalachian St.,te Mountaineers,APP,Appalachian State Mountaineers,APP|Appalachian St.|Appalachian State Mountaineers
+ARIZ,ncaaf,Arizona Wildcats,Arizona,Wildcats,ARIZ,Arizona Wildcats,ARIZ|Arizona|Arizona Wildcats
+ARK,ncaaf,Arkansas Razorbacks,Arkansas,Razorbacks,ARK,Arkansas Razorbacks,ARK|Arkansas|Arkansas Razorbacks
+ARMY,ncaaf,Army Black Knights,Army,Black Knights,ARMY,Army Black Knights,ARMY|Army|Army Black Knights
+ARPB,ncaaf,Arkansas Pine Bluff Golden Lions,Arkansas-Pine Bluff,Golden Lions,ARPB,Arkansas Pine Bluff Golden Lions,ARPB|Arkansas Pine Bluff Golden Lions|Arkansas-Pine Bluff
+ARST,ncaaf,Arkansas State Red Wolves,Arkansas St.,te Red Wolves,ARST,Arkansas State Red Wolves,ARST|Arkansas St.|Arkansas State Red Wolves
+ASU,ncaaf,Arizona State Sun Devils,Arizona St.,te Sun Devils,ASU,Arizona State Sun Devils,ASU|Arizona St.|Arizona State Sun Devils
+AUB,ncaaf,Auburn Tigers,Auburn,Tigers,AUB,Auburn Tigers,AUB|Auburn|Auburn Tigers
+BALL,ncaaf,Ball State Cardinals,Ball St.,te Cardinals,BALL,Ball State Cardinals,BALL|Ball St.|Ball State Cardinals
+BAY,ncaaf,Baylor Bears,Baylor,Bears,BAY,Baylor Bears,BAY|Baylor|Baylor Bears
+BC,ncaaf,Boston College Eagles,Boston College,Eagles,BC,Boston College Eagles,BC|Boston College|Boston College Eagles
+BGSU,ncaaf,Bowling Green Falcons,Bowling Green,Falcons,BGSU,Bowling Green Falcons,BGSU|Bowling Green|Bowling Green Falcons
+BRY,ncaaf,Bryant Bulldogs,Bryant,Bulldogs,BRY,Bryant Bulldogs,BRY|Bryant|Bryant Bulldogs
+BSU,ncaaf,Boise State Broncos,Boise St.,te Broncos,BSU,Boise State Broncos,BSU|Boise St.|Boise State Broncos
+BUFF,ncaaf,Buffalo Bulls,Buffalo,Bulls,BUFF,Buffalo Bulls,BUFF|Buffalo|Buffalo Bulls
+BYU,ncaaf,BYU Cougars,BYU,Cougars,BYU,BYU Cougars,BYU|BYU Cougars
+CAL,ncaaf,California Golden Bears,California,Golden Bears,CAL,California Golden Bears,CAL|California|California Golden Bears
+CAMP,ncaaf,Campbell Fighting Camels,Campbell,Fighting Camels,CAMP,Campbell Fighting Camels,CAMP|Campbell|Campbell Fighting Camels
+CCAR,ncaaf,Coastal Carolina Chanticleers,Coastal Carolina,Chanticleers,CCAR,Coastal Carolina Chanticleers,CCAR|Coastal Carolina|Coastal Carolina Chanticleers
+CCSU,ncaaf,Central Connecticut Blue Devils,Central Connecticut St.,e Devils,CCSU,Central Connecticut Blue Devils,CCSU|Central Connecticut Blue Devils|Central Connecticut St.
+CHAR,ncaaf,Charlotte 49ers,Charlotte,49ers,CHAR,Charlotte 49ers,CHAR|Charlotte|Charlotte 49ers
+CHSO,ncaaf,Charleston Southern Buccaneers,Charleston Southern,Buccaneers,CHSO,Charleston Southern Buccaneers,CHSO|Charleston Southern|Charleston Southern Buccaneers
+CIN,ncaaf,Cincinnati Bearcats,Cincinnati,Bearcats,CIN,Cincinnati Bearcats,CIN|Cincinnati|Cincinnati Bearcats
+CIT,ncaaf,Citadel Bulldogs,The Citadel,ldogs,CIT,Citadel Bulldogs,CIT|Citadel Bulldogs|The Citadel
+CLEM,ncaaf,Clemson Tigers,Clemson,Tigers,CLEM,Clemson Tigers,CLEM|Clemson|Clemson Tigers
+CMU,ncaaf,Central Michigan Chippewas,Central Michigan,Chippewas,CMU,Central Michigan Chippewas,CMU|Central Michigan|Central Michigan Chippewas
+COLG,ncaaf,Colgate Raiders,Colgate,Raiders,COLG,Colgate Raiders,COLG|Colgate|Colgate Raiders
+COLO,ncaaf,Colorado Buffaloes,Colorado,Buffaloes,COLO,Colorado Buffaloes,COLO|Colorado|Colorado Buffaloes
+CONN,ncaaf,UConn Huskies,UConn,Huskies,CONN,UConn Huskies,CONN|UConn|UConn Huskies
+COOK,ncaaf,Bethune-Cookman Wildcats,Bethune-Cookman,Wildcats,COOK,Bethune-Cookman Wildcats,Bethune-Cookman|Bethune-Cookman Wildcats|COOK
+CP,ncaaf,Cal Poly Mustangs,Cal Poly,Mustangs,CP,Cal Poly Mustangs,CP|Cal Poly|Cal Poly Mustangs
+CSU,ncaaf,Colorado State Rams,Colorado St.,te Rams,CSU,Colorado State Rams,CSU|Colorado St.|Colorado State Rams
+DEL,ncaaf,Delaware Blue Hens,Delaware,Blue Hens,DEL,Delaware Blue Hens,DEL|Delaware|Delaware Blue Hens
+DUKE,ncaaf,Duke Blue Devils,Duke,Blue Devils,DUKE,Duke Blue Devils,DUKE|Duke|Duke Blue Devils
+DUQ,ncaaf,Duquesne Dukes,Duquesne,Dukes,DUQ,Duquesne Dukes,DUQ|Duquesne|Duquesne Dukes
+ECU,ncaaf,East Carolina Pirates,East Carolina,Pirates,ECU,East Carolina Pirates,ECU|East Carolina|East Carolina Pirates
+EIU,ncaaf,Eastern Illinois Panthers,Eastern Illinois,Panthers,EIU,Eastern Illinois Panthers,EIU|Eastern Illinois|Eastern Illinois Panthers
+EKY,ncaaf,Eastern Kentucky Colonels,Eastern Kentucky,Colonels,EKY,Eastern Kentucky Colonels,EKY|Eastern Kentucky|Eastern Kentucky Colonels
+EMU,ncaaf,Eastern Michigan Eagles,Eastern Michigan,Eagles,EMU,Eastern Michigan Eagles,EMU|Eastern Michigan|Eastern Michigan Eagles
+ETSU,ncaaf,East Tennessee State Buccaneers,East Tennessee St.,te Buccaneers,ETSU,East Tennessee State Buccaneers,ETSU|East Tennessee St.|East Tennessee State Buccaneers
+FAMU,ncaaf,Florida A&M Rattlers,Florida A&M,Rattlers,FAMU,Florida A&M Rattlers,FAMU|Florida A&M|Florida A&M Rattlers
+FAU,ncaaf,Florida Atlantic Owls,Florida Atlantic,Owls,FAU,Florida Atlantic Owls,FAU|Florida Atlantic|Florida Atlantic Owls
+FIU,ncaaf,Florida International Panthers,Florida International,Panthers,FIU,Florida International Panthers,FIU|Florida International|Florida International Panthers
+FLA,ncaaf,Florida Gators,Florida,Gators,FLA,Florida Gators,FLA|Florida|Florida Gators
+FOR,ncaaf,Fordham Rams,Fordham,Rams,FOR,Fordham Rams,FOR|Fordham|Fordham Rams
+FRES,ncaaf,Fresno State Bulldogs,Fresno St.,te Bulldogs,FRES,Fresno State Bulldogs,FRES|Fresno St.|Fresno State Bulldogs
+FSU,ncaaf,Florida State Seminoles,Florida St.,te Seminoles,FSU,Florida State Seminoles,FSU|Florida St.|Florida State Seminoles
+FUR,ncaaf,Furman Paladins,Furman,Paladins,FUR,Furman Paladins,FUR|Furman|Furman Paladins
+GASO,ncaaf,Georgia Southern Eagles,Georgia Southern,Eagles,GASO,Georgia Southern Eagles,GASO|Georgia Southern|Georgia Southern Eagles
+GAST,ncaaf,Georgia State Panthers,Georgia St.,te Panthers,GAST,Georgia State Panthers,GAST|Georgia St.|Georgia State Panthers
+GRAM,ncaaf,Grambling State Tigers,Grambling St.,te Tigers,GRAM,Grambling State Tigers,GRAM|Grambling St.|Grambling State Tigers
+GT,ncaaf,Georgia Tech Yellow Jackets,Georgia Tech,Yellow Jackets,GT,Georgia Tech Yellow Jackets,GT|Georgia Tech|Georgia Tech Yellow Jackets
+HAMP,ncaaf,Hampton Pirates,Hampton,Pirates,HAMP,Hampton Pirates,HAMP|Hampton|Hampton Pirates
+HAW,ncaaf,Hawaii Rainbow Warriors,Hawai'i,Rainbow Warriors,HAW,Hawaii Rainbow Warriors,HAW|Hawai'i|Hawaii Rainbow Warriors
+HC,ncaaf,Holy Cross Crusaders,Holy Cross,Crusaders,HC,Holy Cross Crusaders,HC|Holy Cross|Holy Cross Crusaders
+HCU,ncaaf,Houston Baptist Huskies,Houston Christian,uskies,HCU,Houston Baptist Huskies,HCU|Houston Baptist Huskies|Houston Christian
+HOU,ncaaf,Houston Cougars,Houston,Cougars,HOU,Houston Cougars,HOU|Houston|Houston Cougars
+HOW,ncaaf,Howard Bison,Howard,Bison,HOW,Howard Bison,HOW|Howard|Howard Bison
+IDHO,ncaaf,Idaho Vandals,Idaho,Vandals,IDHO,Idaho Vandals,IDHO|Idaho|Idaho Vandals
+IDST,ncaaf,Idaho State Bengals,Idaho St.,te Bengals,IDST,Idaho State Bengals,IDST|Idaho St.|Idaho State Bengals
+ILL,ncaaf,Illinois Fighting Illini,Illinois,Fighting Illini,ILL,Illinois Fighting Illini,ILL|Illinois|Illinois Fighting Illini
+ILST,ncaaf,Illinois State Redbirds,Illinois St.,te Redbirds,ILST,Illinois State Redbirds,ILST|Illinois St.|Illinois State Redbirds
+IND,ncaaf,Indiana Hoosiers,Indiana,Hoosiers,IND,Indiana Hoosiers,IND|Indiana|Indiana Hoosiers
+INST,ncaaf,Indiana State Sycamores,Indiana St.,te Sycamores,INST,Indiana State Sycamores,INST|Indiana St.|Indiana State Sycamores
+IOWA,ncaaf,Iowa Hawkeyes,Iowa,Hawkeyes,IOWA,Iowa Hawkeyes,IOWA|Iowa|Iowa Hawkeyes
+ISU,ncaaf,Iowa State Cyclones,Iowa St.,te Cyclones,ISU,Iowa State Cyclones,ISU|Iowa St.|Iowa State Cyclones
+JMU,ncaaf,James Madison Dukes,James Madison,Dukes,JMU,James Madison Dukes,JMU|James Madison|James Madison Dukes
+JVST,ncaaf,Jacksonville State Gamecocks,Jacksonville St.,te Gamecocks,JVST,Jacksonville State Gamecocks,JVST|Jacksonville St.|Jacksonville State Gamecocks
+KENN,ncaaf,Kennesaw State Owls,Kennesaw St.,te Owls,KENN,Kennesaw State Owls,KENN|Kennesaw St.|Kennesaw State Owls
+KENT,ncaaf,Kent State Golden Flashes,Kent St.,te Golden Flashes,KENT,Kent State Golden Flashes,KENT|Kent St.|Kent State Golden Flashes
+KSU,ncaaf,Kansas State Wildcats,Kansas St.,te Wildcats,KSU,Kansas State Wildcats,KSU|Kansas St.|Kansas State Wildcats
+KU,ncaaf,Kansas Jayhawks,Kansas,Jayhawks,KU,Kansas Jayhawks,KU|Kansas|Kansas Jayhawks
+LAF,ncaaf,Lafayette Leopards,Lafayette,Leopards,LAF,Lafayette Leopards,LAF|Lafayette|Lafayette Leopards
+LAM,ncaaf,Lamar Cardinals,Lamar,Cardinals,LAM,Lamar Cardinals,LAM|Lamar|Lamar Cardinals
+LIB,ncaaf,Liberty Flames,Liberty,Flames,LIB,Liberty Flames,LIB|Liberty|Liberty Flames
+LINW,ncaaf,Lindenwood Lions,Lindenwood,Lions,LINW,Lindenwood Lions,LINW|Lindenwood|Lindenwood Lions
+LIU,ncaaf,LIU Sharks,LIU,Sharks,LIU,LIU Sharks,LIU|LIU Sharks
+LOU,ncaaf,Louisville Cardinals,Louisville,Cardinals,LOU,Louisville Cardinals,LOU|Louisville|Louisville Cardinals
+LSU,ncaaf,LSU Tigers,LSU,Tigers,LSU,LSU Tigers,LSU|LSU Tigers
+LT,ncaaf,Louisiana Tech Bulldogs,Louisiana Tech,Bulldogs,LT,Louisiana Tech Bulldogs,LT|Louisiana Tech|Louisiana Tech Bulldogs
+MASS,ncaaf,UMass Minutemen,UMass,Minutemen,MASS,UMass Minutemen,MASS|UMass|UMass Minutemen
+MD,ncaaf,Maryland Terrapins,Maryland,Terrapins,MD,Maryland Terrapins,MD|Maryland|Maryland Terrapins
+ME,ncaaf,Maine Black Bears,Maine,Black Bears,ME,Maine Black Bears,ME|Maine|Maine Black Bears
+MEM,ncaaf,Memphis Tigers,Memphis,Tigers,MEM,Memphis Tigers,MEM|Memphis|Memphis Tigers
+MHU,ncaaf,Mercyhurst Lakers,Mercyhurst,Lakers,MHU,Mercyhurst Lakers,MHU|Mercyhurst|Mercyhurst Lakers
+MIA,ncaaf,Miami Hurricanes,Miami (FL),icanes,MIA,Miami Hurricanes,MIA|Miami (FL)|Miami Hurricanes
+MICH,ncaaf,Michigan Wolverines,Michigan,Wolverines,MICH,Michigan Wolverines,MICH|Michigan|Michigan Wolverines
+MINN,ncaaf,Minnesota Golden Gophers,Minnesota,Golden Gophers,MINN,Minnesota Golden Gophers,MINN|Minnesota|Minnesota Golden Gophers
+MISS,ncaaf,Ole Miss Rebels,Ole Miss,Rebels,MISS,Ole Miss Rebels,MISS|Ole Miss|Ole Miss Rebels
+MIZZ,ncaaf,Missouri Tigers,Missouri,Tigers,MIZZ,Missouri Tigers,MIZZ|Missouri|Missouri Tigers
+MOH,ncaaf,Miami (OH) RedHawks,Miami (OH),RedHawks,MOH|M-OH,Miami (OH) RedHawks,MOH|Miami (OH)|Miami (OH) RedHawks
+MONM,ncaaf,Monmouth Hawks,Monmouth,Hawks,MONM,Monmouth Hawks,MONM|Monmouth|Monmouth Hawks
+MORG,ncaaf,Morgan State Bears,Morgan St.,te Bears,MORG,Morgan State Bears,MORG|Morgan St.|Morgan State Bears
+MOSU,ncaaf,Missouri State Bears,Missouri St.,te Bears,MOSU,Missouri State Bears,MOSU|Missouri St.|Missouri State Bears
+MRMK,ncaaf,Merrimack Warriors,Merrimack,Warriors,MRMK,Merrimack Warriors,MRMK|Merrimack|Merrimack Warriors
+MRSH,ncaaf,Marshall Thundering Herd,Marshall,Thundering Herd,MRSH,Marshall Thundering Herd,MRSH|Marshall|Marshall Thundering Herd
+MSST,ncaaf,Mississippi State Bulldogs,Mississippi St.,te Bulldogs,MSST,Mississippi State Bulldogs,MSST|Mississippi St.|Mississippi State Bulldogs
+MSU,ncaaf,Michigan State Spartans,Michigan St.,te Spartans,MSU,Michigan State Spartans,MSU|Michigan St.|Michigan State Spartans
+MTST,ncaaf,Montana State Bobcats,Montana St.,te Bobcats,MTST,Montana State Bobcats,MTST|Montana St.|Montana State Bobcats
+MTU,ncaaf,Middle Tennessee Blue Raiders,Middle Tennessee,Blue Raiders,MTU,Middle Tennessee Blue Raiders,MTU|Middle Tennessee|Middle Tennessee Blue Raiders
+MURR,ncaaf,Murray State Racers,Murray St.,te Racers,MURR,Murray State Racers,MURR|Murray St.|Murray State Racers
+MVSU,ncaaf,Mississippi Valley State Delta Devils,Mississippi Valley St.,te Delta Devils,MVSU,Mississippi Valley State Delta Devils,MVSU|Mississippi Valley St.|Mississippi Valley State Delta Devils
+NAU,ncaaf,Northern Arizona Lumberjacks,Northern Arizona,Lumberjacks,NAU,Northern Arizona Lumberjacks,NAU|Northern Arizona|Northern Arizona Lumberjacks
+NAVY,ncaaf,Navy Midshipmen,Navy,Midshipmen,NAVY,Navy Midshipmen,NAVY|Navy|Navy Midshipmen
+NCAT,ncaaf,North Carolina A&T Aggies,North Carolina A&T,Aggies,NCAT,North Carolina A&T Aggies,NCAT|North Carolina A&T|North Carolina A&T Aggies
+NCST,ncaaf,NC State Wolfpack,North Carolina St.,NC State Wolfpack,NCST,NC State Wolfpack,NC State Wolfpack|NCST|North Carolina St.
+ND,ncaaf,Notre Dame Fighting Irish,Notre Dame,Fighting Irish,ND,Notre Dame Fighting Irish,ND|Notre Dame|Notre Dame Fighting Irish
+NDSU,ncaaf,North Dakota State Bison,North Dakota St.,te Bison,NDSU,North Dakota State Bison,NDSU|North Dakota St.|North Dakota State Bison
+NEB,ncaaf,Nebraska Cornhuskers,Nebraska,Cornhuskers,NEB,Nebraska Cornhuskers,NEB|Nebraska|Nebraska Cornhuskers
+NEV,ncaaf,Nevada Wolf Pack,Nevada,Wolf Pack,NEV,Nevada Wolf Pack,NEV|Nevada|Nevada Wolf Pack
+NICH,ncaaf,Nicholls State Colonels,Nicholls St.,te Colonels,NICH,Nicholls State Colonels,NICH|Nicholls St.|Nicholls State Colonels
+NIU,ncaaf,Northern Illinois Huskies,Northern Illinois,Huskies,NIU,Northern Illinois Huskies,NIU|Northern Illinois|Northern Illinois Huskies
+NMSU,ncaaf,New Mexico State Aggies,New Mexico St.,te Aggies,NMSU,New Mexico State Aggies,NMSU|New Mexico St.|New Mexico State Aggies
+NORF,ncaaf,Norfolk State Spartans,Norfolk St.,te Spartans,NORF,Norfolk State Spartans,NORF|Norfolk St.|Norfolk State Spartans
+NW,ncaaf,Northwestern Wildcats,Northwestern,Wildcats,NW,Northwestern Wildcats,NW|Northwestern|Northwestern Wildcats
+NWST,ncaaf,Northwestern State Demons,Northwestern St.,te Demons,NWST,Northwestern State Demons,NWST|Northwestern St.|Northwestern State Demons
+ODU,ncaaf,Old Dominion Monarchs,Old Dominion,Monarchs,ODU,Old Dominion Monarchs,ODU|Old Dominion|Old Dominion Monarchs
+OHIO,ncaaf,Ohio Bobcats,Ohio,Bobcats,OHIO,Ohio Bobcats,OHIO|Ohio|Ohio Bobcats
+OKLA,ncaaf,Oklahoma Sooners,Oklahoma,Sooners,OKLA,Oklahoma Sooners,OKLA|Oklahoma|Oklahoma Sooners
+OKST,ncaaf,Oklahoma State Cowboys,Oklahoma St.,te Cowboys,OKST,Oklahoma State Cowboys,OKST|Oklahoma St.|Oklahoma State Cowboys
+ORE,ncaaf,Oregon Ducks,Oregon,Ducks,ORE,Oregon Ducks,ORE|Oregon|Oregon Ducks
+ORST,ncaaf,Oregon State Beavers,Oregon St.,te Beavers,ORST,Oregon State Beavers,ORST|Oregon St.|Oregon State Beavers
+OSU,ncaaf,Ohio State Buckeyes,Ohio St.,te Buckeyes,OSU,Ohio State Buckeyes,OSU|Ohio St.|Ohio State Buckeyes
+PEAY,ncaaf,Austin Peay Governors,Austin Peay,Governors,PEAY,Austin Peay Governors,Austin Peay|Austin Peay Governors|PEAY
+PITT,ncaaf,Pittsburgh Panthers,Pittsburgh,Panthers,PITT,Pittsburgh Panthers,PITT|Pittsburgh|Pittsburgh Panthers
+PRST,ncaaf,Portland State Vikings,Portland St.,te Vikings,PRST,Portland State Vikings,PRST|Portland St.|Portland State Vikings
+PSU,ncaaf,Penn State Nittany Lions,Penn St.,te Nittany Lions,PSU,Penn State Nittany Lions,PSU|Penn St.|Penn State Nittany Lions
+PUR,ncaaf,Purdue Boilermakers,Purdue,Boilermakers,PUR,Purdue Boilermakers,PUR|Purdue|Purdue Boilermakers
+PV,ncaaf,Prairie View A&M Panthers,Prairie View A&M,Panthers,PV,Prairie View A&M Panthers,PV|Prairie View A&M|Prairie View A&M Panthers
+RICE,ncaaf,Rice Owls,Rice,Owls,RICE,Rice Owls,RICE|Rice|Rice Owls
+RICH,ncaaf,Richmond Spiders,Richmond,Spiders,RICH,Richmond Spiders,RICH|Richmond|Richmond Spiders
+RMU,ncaaf,Robert Morris Colonials,Robert Morris,Colonials,RMU,Robert Morris Colonials,RMU|Robert Morris|Robert Morris Colonials
+RUTG,ncaaf,Rutgers Scarlet Knights,Rutgers,Scarlet Knights,RUTG,Rutgers Scarlet Knights,RUTG|Rutgers|Rutgers Scarlet Knights
+SAC,ncaaf,Sacramento State Hornets,Sacramento St.,te Hornets,SAC,Sacramento State Hornets,SAC|Sacramento St.|Sacramento State Hornets
+SCAR,ncaaf,South Carolina Gamecocks,South Carolina,Gamecocks,SCAR,South Carolina Gamecocks,SCAR|South Carolina|South Carolina Gamecocks
+SDST,ncaaf,South Dakota State Jackrabbits,South Dakota St.,te Jackrabbits,SDST,South Dakota State Jackrabbits,SDST|South Dakota St.|South Dakota State Jackrabbits
+SDSU,ncaaf,San Diego State Aztecs,San Diego St.,te Aztecs,SDSU,San Diego State Aztecs,SDSU|San Diego St.|San Diego State Aztecs
+SELA,ncaaf,Southeastern Louisiana Lions,Southeastern Louisiana,Lions,SELA,Southeastern Louisiana Lions,SELA|Southeastern Louisiana|Southeastern Louisiana Lions
+SEMO,ncaaf,Southeast Missouri State Redhawks,Southeast Missouri St.,te Redhawks,SEMO,Southeast Missouri State Redhawks,SEMO|Southeast Missouri St.|Southeast Missouri State Redhawks
+SHSU,ncaaf,Sam Houston State Bearkats,Sam Houston,State Bearkats,SHSU,Sam Houston State Bearkats,SHSU|Sam Houston|Sam Houston State Bearkats
+SHU,ncaaf,Sacred Heart Pioneers,Sacred Heart,Pioneers,SHU,Sacred Heart Pioneers,SHU|Sacred Heart|Sacred Heart Pioneers
+SJSU,ncaaf,San Jose State Spartans,San Jose St.,te Spartans,SJSU,San Jose State Spartans,SJSU|San Jose St.|San Jose State Spartans
+SMU,ncaaf,SMU Mustangs,SMU,Mustangs,SMU,SMU Mustangs,SMU|SMU Mustangs
+SOU,ncaaf,Southern University Jaguars,Southern University,Jaguars,SOU,Southern University Jaguars,SOU|Southern University|Southern University Jaguars
+STAN,ncaaf,Stanford Cardinal,Stanford,Cardinal,STAN,Stanford Cardinal,STAN|Stanford|Stanford Cardinal
+STON,ncaaf,Stony Brook Seawolves,Stony Brook,Seawolves,STON,Stony Brook Seawolves,STON|Stony Brook|Stony Brook Seawolves
+SUU,ncaaf,Southern Utah Thunderbirds,Southern Utah,Thunderbirds,SUU,Southern Utah Thunderbirds,SUU|Southern Utah|Southern Utah Thunderbirds
+SYR,ncaaf,Syracuse Orange,Syracuse,Orange,SYR,Syracuse Orange,SYR|Syracuse|Syracuse Orange
+TARL,ncaaf,Tarleton State Texans,Tarleton St.,te Texans,TARL,Tarleton State Texans,TARL|Tarleton St.|Tarleton State Texans
+TCU,ncaaf,TCU Horned Frogs,TCU,Horned Frogs,TCU,TCU Horned Frogs,TCU|TCU Horned Frogs
+TEM,ncaaf,Temple Owls,Temple,Owls,TEM,Temple Owls,TEM|Temple|Temple Owls
+TENN,ncaaf,Tennessee Volunteers,Tennessee,Volunteers,TENN,Tennessee Volunteers,TENN|Tennessee|Tennessee Volunteers
+TEX,ncaaf,Texas Longhorns,Texas,Longhorns,TEX,Texas Longhorns,TEX|Texas|Texas Longhorns
+TLSA,ncaaf,Tulsa Golden Hurricane,Tulsa,Golden Hurricane,TLSA,Tulsa Golden Hurricane,TLSA|Tulsa|Tulsa Golden Hurricane
+TNST,ncaaf,Tennessee State Tigers,Tennessee St.,te Tigers,TNST,Tennessee State Tigers,TNST|Tennessee St.|Tennessee State Tigers
+TOL,ncaaf,Toledo Rockets,Toledo,Rockets,TOL,Toledo Rockets,TOL|Toledo|Toledo Rockets
+TOWS,ncaaf,Towson Tigers,Towson,Tigers,TOWS,Towson Tigers,TOWS|Towson|Towson Tigers
+TROY,ncaaf,Troy Trojans,Troy,Trojans,TROY,Troy Trojans,TROY|Troy|Troy Trojans
+TTU,ncaaf,Texas Tech Red Raiders,Texas Tech,Red Raiders,TTU,Texas Tech Red Raiders,TTU|Texas Tech|Texas Tech Red Raiders
+TULN,ncaaf,Tulane Green Wave,Tulane,Green Wave,TULN,Tulane Green Wave,TULN|Tulane|Tulane Green Wave
+TXAM,ncaaf,Texas A&M Aggies,Texas A&M,Aggies,TXAM,Texas A&M Aggies,TXAM|Texas A&M|Texas A&M Aggies
+TXSO,ncaaf,Texas Southern Tigers,Texas Southern,Tigers,TXSO,Texas Southern Tigers,TXSO|Texas Southern|Texas Southern Tigers
+TXST,ncaaf,Texas State Bobcats,Texas St.,te Bobcats,TXST,Texas State Bobcats,TXST|Texas St.|Texas State Bobcats
+UAB,ncaaf,UAB Blazers,UAB,Blazers,UAB,UAB Blazers,UAB|UAB Blazers
+UCD,ncaaf,UC Davis Aggies,UC Davis,Aggies,UCD,UC Davis Aggies,UC Davis|UC Davis Aggies|UCD
+UCF,ncaaf,UCF Knights,UCF,Knights,UCF,UCF Knights,UCF|UCF Knights
+UCLA,ncaaf,UCLA Bruins,UCLA,Bruins,UCLA,UCLA Bruins,UCLA|UCLA Bruins
+UGA,ncaaf,Georgia Bulldogs,Georgia,Bulldogs,UGA,Georgia Bulldogs,Georgia|Georgia Bulldogs|UGA
+UK,ncaaf,Kentucky Wildcats,Kentucky,Wildcats,UK,Kentucky Wildcats,Kentucky|Kentucky Wildcats|UK
+ULL,ncaaf,Louisiana Ragin Cajuns,Louisiana,Ragin Cajuns,ULL,Louisiana Ragin Cajuns,Louisiana|Louisiana Ragin Cajuns|ULL
+ULM,ncaaf,UL Monroe Warhawks,Louisiana-Monroe,ks,ULM,UL Monroe Warhawks,Louisiana-Monroe|UL Monroe Warhawks|ULM
+UNA,ncaaf,North Alabama Lions,North Alabama,Lions,UNA,North Alabama Lions,North Alabama|North Alabama Lions|UNA
+UNC,ncaaf,North Carolina Tar Heels,North Carolina,Tar Heels,UNC,North Carolina Tar Heels,North Carolina|North Carolina Tar Heels|UNC
+UNCO,ncaaf,Northern Colorado Bears,Northern Colorado,Bears,UNCO,Northern Colorado Bears,Northern Colorado|Northern Colorado Bears|UNCO
+UNH,ncaaf,New Hampshire Wildcats,New Hampshire,Wildcats,UNH,New Hampshire Wildcats,New Hampshire|New Hampshire Wildcats|UNH
+UNLV,ncaaf,UNLV Rebels,UNLV,Rebels,UNLV,UNLV Rebels,UNLV|UNLV Rebels
+UNM,ncaaf,New Mexico Lobos,New Mexico,Lobos,UNM,New Mexico Lobos,New Mexico|New Mexico Lobos|UNM
+UNT,ncaaf,North Texas Mean Green,North Texas,Mean Green,UNT,North Texas Mean Green,North Texas|North Texas Mean Green|UNT
+URI,ncaaf,Rhode Island Rams,Rhode Island,Rams,URI,Rhode Island Rams,Rhode Island|Rhode Island Rams|URI
+USA,ncaaf,South Alabama Jaguars,South Alabama,Jaguars,USA,South Alabama Jaguars,South Alabama|South Alabama Jaguars|USA
+USC,ncaaf,USC Trojans,USC,Trojans,USC,USC Trojans,USC|USC Trojans
+USF,ncaaf,South Florida Bulls,South Florida,Bulls,USF,South Florida Bulls,South Florida|South Florida Bulls|USF
+USM,ncaaf,Southern Mississippi Golden Eagles,Southern Miss,issippi Golden Eagles,USM,Southern Mississippi Golden Eagles,Southern Miss|Southern Mississippi Golden Eagles|USM
+USU,ncaaf,Utah State Aggies,Utah St.,te Aggies,USU,Utah State Aggies,USU|Utah St.|Utah State Aggies
+UTAH,ncaaf,Utah Utes,Utah,Utes,UTAH,Utah Utes,UTAH|Utah|Utah Utes
+UTEP,ncaaf,UTEP Miners,UTEP,Miners,UTEP,UTEP Miners,UTEP|UTEP Miners
+UTM,ncaaf,UT Martin Skyhawks,Tennessee-Martin,ks,UTM,UT Martin Skyhawks,Tennessee-Martin|UT Martin Skyhawks|UTM
+UTRGV,ncaaf,UT Rio Grande Valley Vaqueros,UT Rio Grande Valley,Vaqueros,UTRGV,UT Rio Grande Valley Vaqueros,UT Rio Grande Valley|UT Rio Grande Valley Vaqueros|UTRGV
+UTSA,ncaaf,UTSA Roadrunners,UTSA,Roadrunners,UTSA,UTSA Roadrunners,UTSA|UTSA Roadrunners
+UTU,ncaaf,Utah Tech Trailblazers,Utah Tech,Trailblazers,UTU,Utah Tech Trailblazers,UTU|Utah Tech|Utah Tech Trailblazers
+UVA,ncaaf,Virginia Cavaliers,Virginia,Cavaliers,UVA,Virginia Cavaliers,UVA|Virginia|Virginia Cavaliers
+UWGA,ncaaf,West Georgia Wolves,West Georgia,Wolves,UWGA,West Georgia Wolves,UWGA|West Georgia|West Georgia Wolves
+VAN,ncaaf,Vanderbilt Commodores,Vanderbilt,Commodores,VAN,Vanderbilt Commodores,VAN|Vanderbilt|Vanderbilt Commodores
+VILL,ncaaf,Villanova Wildcats,Villanova,Wildcats,VILL,Villanova Wildcats,VILL|Villanova|Villanova Wildcats
+VMI,ncaaf,VMI Keydets,VMI,Keydets,VMI,VMI Keydets,VMI|VMI Keydets
+VT,ncaaf,Virginia Tech Hokies,Virginia Tech,Hokies,VT,Virginia Tech Hokies,VT|Virginia Tech|Virginia Tech Hokies
+WAG,ncaaf,Wagner Seahawks,Wagner,Seahawks,WAG,Wagner Seahawks,WAG|Wagner|Wagner Seahawks
+WAKE,ncaaf,Wake Forest Demon Deacons,Wake Forest,Demon Deacons,WAKE,Wake Forest Demon Deacons,WAKE|Wake Forest|Wake Forest Demon Deacons
+WASH,ncaaf,Washington Huskies,Washington,Huskies,WASH,Washington Huskies,WASH|Washington|Washington Huskies
+WCU,ncaaf,Western Carolina Catamounts,Western Carolina,Catamounts,WCU,Western Carolina Catamounts,WCU|Western Carolina|Western Carolina Catamounts
+WEB,ncaaf,Weber State Wildcats,Weber St.,te Wildcats,WEB,Weber State Wildcats,WEB|Weber St.|Weber State Wildcats
+WEBB,ncaaf,Gardner-Webb Runnin Bulldogs,Gardner-Webb,Runnin Bulldogs,WEBB,Gardner-Webb Runnin Bulldogs,Gardner-Webb|Gardner-Webb Runnin Bulldogs|WEBB
+WIS,ncaaf,Wisconsin Badgers,Wisconsin,Badgers,WIS,Wisconsin Badgers,WIS|Wisconsin|Wisconsin Badgers
+WIU,ncaaf,Western Illinois Leathernecks,Western Illinois,Leathernecks,WIU,Western Illinois Leathernecks,WIU|Western Illinois|Western Illinois Leathernecks
+WKU,ncaaf,Western Kentucky Hilltoppers,Western Kentucky,Hilltoppers,WKU,Western Kentucky Hilltoppers,WKU|Western Kentucky|Western Kentucky Hilltoppers
+WMU,ncaaf,Western Michigan Broncos,Western Michigan,Broncos,WMU,Western Michigan Broncos,WMU|Western Michigan|Western Michigan Broncos
+WOF,ncaaf,Wofford Terriers,Wofford,Terriers,WOF,Wofford Terriers,WOF|Wofford|Wofford Terriers
+WSU,ncaaf,Washington State Cougars,Washington St.,te Cougars,WSU,Washington State Cougars,WSU|Washington St.|Washington State Cougars
+WVU,ncaaf,West Virginia Mountaineers,West Virginia,Mountaineers,WVU,West Virginia Mountaineers,WVU|West Virginia|West Virginia Mountaineers
+WYO,ncaaf,Wyoming Cowboys,Wyoming,Cowboys,WYO,Wyoming Cowboys,WYO|Wyoming|Wyoming Cowboys
+YSU,ncaaf,Youngstown St Penguins,Youngstown St.,Penguins,YSU,Youngstown St Penguins,YSU|Youngstown St Penguins|Youngstown St.
+AAMU,ncaaf,Alabama A&M,Alabama A&M,,AAMU,,AAMU
+ALSU,ncaaf,Albany State Golden Rams,Albany State Golden Rams,,ALSU,,ALSU
+AUSC,ncaaf,Anderson (SC) Trojans,Anderson (SC) Trojans,,AUSC,,AUSC
+BRWN,ncaaf,Brown,Brown,,BRWN,,BRWN
+BUCK,ncaaf,Bucknell,Bucknell,,BUCK,,BUCK
+BUT,ncaaf,Butler,Butler,,BUT,,BUT
+CARK,ncaaf,Central Arkansas,Central Arkansas,,CARK,,CARK
+CAU,ncaaf,Clark Atlanta Panthers,Clark Atlanta Panthers,,CAU,,CAU
+CHAT,ncaaf,Chattanooga,Chattanooga,,CHAT,,CHAT
+CHS,ncaaf,Chicago St.,Chicago St.,,CHS,,CHS
+CLMB,ncaaf,Columbia,Columbia,,CLMB,,CLMB
+COR,ncaaf,Cornell,Cornell,,COR,,COR
+CUWV,ncaaf,Concord Mountain Lions,Concord Mountain Lions,,CUWV,,CUWV
+CWU,ncaaf,Central Washington Wildcats,Central Washington Wildcats,,CWU,,CWU
+DART,ncaaf,Dartmouth,Dartmouth,,DART,,DART
+DAV,ncaaf,Davidson,Davidson,,DAV,,DAV
+DAY,ncaaf,Dayton,Dayton,,DAY,,DAY
+DRKE,ncaaf,Drake,Drake,,DRKE,,DRKE
+DSU,ncaaf,Delaware St.,Delaware St.,,DSU,,DSU
+ECSU,ncaaf,Elizabeth City State Vikings,Elizabeth City State Vikings,,ECSU,,ECSU
+ELON,ncaaf,Elon,Elon,,ELON,,ELON
+ETAM,ncaaf,East Texas A&M,East Texas A&M,,ETAM,,ETAM
+EWC,ncaaf,Edward Waters Tigers,Edward Waters Tigers,,EWC,,EWC
+EWU,ncaaf,Eastern Washington,Eastern Washington,,EWU,,EWU
+FMSU,ncaaf,Fairmont State Fighting Falcons,Fairmont State Fighting Falcons,,FMSU,,FMSU
+FPU,ncaaf,Franklin Pierce Ravens,Franklin Pierce Ravens,,FPU,,FPU
+GC,ncaaf,Georgetown College Tigers,Georgetown College Tigers,,GC,,GC
+GSC,ncaaf,Glenville State College Pioneers,Glenville State College Pioneers,,GSC,,GSC
+GTWN,ncaaf,Georgetown,Georgetown,,GTWN,,GTWN
+HARV,ncaaf,Harvard,Harvard,,HARV,,HARV
+IW,ncaaf,Incarnate Word,Incarnate Word,,IW,,IW
+JKST,ncaaf,Jackson St.,Jackson St.,,JKST,,JKST
+KCU,ncaaf,Kentucky Christian Knights,Kentucky Christian Knights,,KCU,,KCU
+LAWT,ncaaf,Lawrence Tech Blue Devils,Lawrence Tech Blue Devils,,LAWT,,LAWT
+LC,ncaaf,Lane Dragons,Lane Dragons,,LC,,LC
+LEH,ncaaf,Lehigh,Lehigh,,LEH,,LEH
+MC,ncaaf,Morehouse Maroon Tigers,Morehouse Maroon Tigers,,MC,,MC
+MCNS,ncaaf,McNeese,McNeese,,MCNS,,MCNS
+MER,ncaaf,Mercer,Mercer,,MER,,MER
+MILES,ncaaf,Miles Golden Bears,Miles Golden Bears,,MILES,,MILES
+MONT,ncaaf,Montana,Montana,,MONT,,MONT
+MORE,ncaaf,Morehead St.,Morehead St.,,MORE,,MORE
+MRST,ncaaf,Marist,Marist,,MRST,,MRST
+NCCU,ncaaf,North Carolina Central,North Carolina Central,,NCCU,,NCCU
+NHC,ncaaf,New Haven,New Haven,,NHC,,NHC
+NWIA,ncaaf,Northwestern (IA) Red Raiders,Northwestern (IA) Red Raiders,,NWIA,,NWIA
+OHDU,ncaaf,Ohio Dominican Panthers,Ohio Dominican Panthers,,OHDU,,OHDU
+OPSU,ncaaf,Oklahoma Panhandle State Aggies,Oklahoma Panhandle State Aggies,,OPSU,,OPSU
+PENN,ncaaf,Penn,Penn,,PENN,,PENN
+PRE,ncaaf,Presbyterian,Presbyterian,,PRE,,PRE
+PRIN,ncaaf,Princeton,Princeton,,PRIN,,PRIN
+ROOS,ncaaf,Roosevelt,Roosevelt,,ROOS,,ROOS
+SAM,ncaaf,Samford,Samford,,SAM,,SAM
+SAV,ncaaf,Savannah State Tigers,Savannah State Tigers,,SAV,,SAV
+SCST,ncaaf,South Carolina St.,South Carolina St.,,SCST,,SCST
+SCSU,ncaaf,Southern Connecticut State Owls,Southern Connecticut State Owls,,SCSU,,SCSU
+SDAK,ncaaf,South Dakota,South Dakota,,SDAK,,SDAK
+SDSMT,ncaaf,South Dakota Mines Hardrockers,South Dakota Mines Hardrockers,,SDSMT,,SDSMT
+SFA,ncaaf,Stephen F. Austin,Stephen F. Austin,,SFA,,SFA
+SFIL,ncaaf,St. Francis (IL) Fighting Saints,St. Francis (IL) Fighting Saints,,SFIL,,SFIL
+SFPA,ncaaf,St. Francis (PA),St. Francis (PA),,SFPA,,SFPA
+SIU,ncaaf,Southern Illinois,Southern Illinois,,SIU,,SIU
+STET,ncaaf,Stetson,Stetson,,STET,,STET
+STNH,ncaaf,Stonehill,Stonehill,,STNH,,STNH
+TAMC,ncaaf,East Texas A&M,East Texas A&M,,TAMC,,TAMC
+TC,ncaaf,Tusculum Pioneers,Tusculum Pioneers,,TC,,TC
+TNTC,ncaaf,Tennessee Tech,Tennessee Tech,,TNTC,,TNTC
+TWU,ncaaf,Texas Wesleyan Rams,Texas Wesleyan Rams,,TWU,,TWU
+UND,ncaaf,North Dakota,North Dakota,,UND,,UND
+UNI,ncaaf,Northern Iowa,Northern Iowa,,UNI,,UNI
+USD,ncaaf,San Diego,San Diego,,USD,,USD
+UST,ncaaf,St. Thomas,St. Thomas,,UST,,UST
+UTPB,ncaaf,Texas Permian Basin Falcons,Texas Permian Basin Falcons,,UTPB,,UTPB
+UVAW,ncaaf,UVA Wise Cavaliers,UVA Wise Cavaliers,,UVAW,,UVAW
+UWFL,ncaaf,West Florida,West Florida,,UWFL,,UWFL
+VALP,ncaaf,Valparaiso,Valparaiso,,VALP,,VALP
+VLB,ncaaf,Virginia-Lynchburg Dragons,Virginia-Lynchburg Dragons,,VLB,,VLB
+WM,ncaaf,William & Mary,William & Mary,,WM,,WM
+WSSU,ncaaf,Winston-Salem State Rams,Winston-Salem State Rams,,WSSU,,WSSU
+WVSU,ncaaf,West Virginia State Yellow Jackets,West Virginia State Yellow Jackets,,WVSU,,WVSU
+YALE,ncaaf,Yale,Yale,,YALE,,YALE

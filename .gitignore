@@ -1,0 +1,20 @@
+.env
+raw/
+logs/
+warehouse.duckdb
+warehouse.duckdb.wal
+export/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# --- deploy safety -------------------------------------------------------
+# Never commit real secrets; the .example files are the templates.
+.streamlit/secrets.toml
+.env.*
+!.env.example
+# Generated data exports are reproducible from the warehouse.
+logs/report_data.json
+# report/calibration_report.html IS committed on purpose: Streamlit Community
+# Cloud has no warehouse, so the committed HTML is what the public app serves.

@@ -1,0 +1,59 @@
+# ECON 3895 -- Kalshi vs. sportsbook pipeline
+# Install on the department Linux box with:   crontab scripts/crontab.example
+#
+# ---------------------------------------------------------------------------
+# TIMEZONE. These entries assume the crontab runs in EASTERN time, because the
+# spec specifies the daily jobs in ET and game_date_et is an ET label. Set TZ
+# explicitly rather than trusting the box: a server on UTC would run the
+# "06:00 ET" scores job at 01:00 ET, before the late games have final scores.
+# ---------------------------------------------------------------------------
+TZ=America/New_York
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+# Failures land in your inbox. This is the entire alerting strategy (§0.5) --
+# a collector that errors exits non-zero and cron mails the output.
+MAILTO=snoblejo@charlotte.edu
+
+# Repo root. Change if you deploy somewhere else.
+ECON3895_ROOT=/srv/econ3895
+
+# --------------------------------------------------------------------------
+# Collectors. flock -n is a second layer; pipeline/lock.py already prevents
+# overlap in-process so the behaviour is identical on Windows (no flock there).
+# --------------------------------------------------------------------------
+
+# Sportsbook odds -- runs every minute and DECIDES whether to spend a call.
+# It is slot-targeted and quota-aware (§4, docs/quota.md): it exits 0 silently
+# unless a kickoff ladder target is due, so the every-minute schedule is cheap.
+* * * * * flock -n /tmp/econ3895-odds.lock $ECON3895_ROOT/scripts/run_collector.sh odds_snapshot
+
+# Kalshi markets + orderbooks. Unauthenticated and free, so poll generously.
+# NOTE: scheduled alongside the odds collector, NOT after it. Archived Kalshi
+# markets return [] forever, so nothing here is backfillable either
+# (docs/VERIFIED_API.md corrects the spec's build order on this point).
+*/5 * * * * flock -n /tmp/econ3895-kalshi.lock $ECON3895_ROOT/scripts/run_collector.sh kalshi_markets
+
+# 1-minute OHLC backfill, 04:00 ET. This is the PRIMARY Kalshi closing-price
+# source: candles carry yes_bid/yes_ask back to the market's open instant, so
+# the closing price is exact and independent of polling cadence -- but only
+# while the market is still listed. Critical path with a deadline.
+0 4 * * * flock -n /tmp/econ3895-candles.lock $ECON3895_ROOT/scripts/run_collector.sh kalshi_candles
+
+# Independent settlement source, 06:00 ET (after the latest games have final
+# scores). Costs Odds API quota; daysFrom is capped at 3 by the vendor.
+0 6 * * * flock -n /tmp/econ3895-scores.lock $ECON3895_ROOT/scripts/run_collector.sh scores
+
+# Rebuild the warehouse from raw, 07:00 ET. Idempotent, so re-running is free;
+# this is also the recovery procedure after a bad load.
+0 7 * * * flock -n /tmp/econ3895-rebuild.lock $ECON3895_ROOT/scripts/run_collector.sh rebuild
+
+# --------------------------------------------------------------------------
+# Verify it is actually running:
+#   crontab -l
+#   tail -f $ECON3895_ROOT/logs/odds_snapshot.log
+#   sqlite3-style check:  python -m normalize.load_runlog && \
+#     python -c "import duckdb;print(duckdb.connect('warehouse.duckdb').execute(
+#       'select collector,max(started_utc),max(exit_code) from collector_runs group by 1').fetchall())"
+# A flat volume trend or a stale freshness number in the dashboard means a
+# collector is failing silently -- check the .log files first.
+# --------------------------------------------------------------------------

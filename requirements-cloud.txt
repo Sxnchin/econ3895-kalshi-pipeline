@@ -1,0 +1,4 @@
+# Streamlit Community Cloud only serves streamlit_app.py, which reads a static
+# HTML file. Nothing else is needed there; the full local stack is in
+# requirements.txt.
+streamlit>=1.40

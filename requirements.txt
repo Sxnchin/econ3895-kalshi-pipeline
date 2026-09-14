@@ -1,0 +1,10 @@
+# ECON 3895 — Kalshi vs. Sportsbook pipeline
+requests>=2.32
+duckdb>=1.1
+pandas>=2.2
+pyarrow>=17
+streamlit>=1.40
+altair>=5.4
+python-dateutil>=2.9
+tzdata>=2024.1        # required on Windows for zoneinfo("America/New_York")
+pytest>=8.0

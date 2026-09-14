@@ -1,0 +1,14 @@
+# Dark by default so the deployed page matches the report it serves.
+[theme]
+base = "dark"
+backgroundColor = "#0b0b0d"
+secondaryBackgroundColor = "#131316"
+textColor = "#f4f4f5"
+primaryColor = "#3987e5"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
