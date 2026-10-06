@@ -52,10 +52,12 @@ BC,ncaaf,Boston College Eagles,Boston College,Eagles,BC,Boston College Eagles,BC
 BGSU,ncaaf,Bowling Green Falcons,Bowling Green,Falcons,BGSU,Bowling Green Falcons,BGSU|Bowling Green|Bowling Green Falcons
 BRY,ncaaf,Bryant Bulldogs,Bryant,Bulldogs,BRY,Bryant Bulldogs,BRY|Bryant|Bryant Bulldogs
 BSU,ncaaf,Boise State Broncos,Boise St.,te Broncos,BSU,Boise State Broncos,BSU|Boise St.|Boise State Broncos
+BUCK,ncaaf,Bucknell Bison,Bucknell,Bison,BUCK,Bucknell Bison,BUCK|Bucknell|Bucknell Bison
 BUFF,ncaaf,Buffalo Bulls,Buffalo,Bulls,BUFF,Buffalo Bulls,BUFF|Buffalo|Buffalo Bulls
 BYU,ncaaf,BYU Cougars,BYU,Cougars,BYU,BYU Cougars,BYU|BYU Cougars
 CAL,ncaaf,California Golden Bears,California,Golden Bears,CAL,California Golden Bears,CAL|California|California Golden Bears
 CAMP,ncaaf,Campbell Fighting Camels,Campbell,Fighting Camels,CAMP,Campbell Fighting Camels,CAMP|Campbell|Campbell Fighting Camels
+CARK,ncaaf,Central Arkansas Bears,Central Arkansas,Bears,CARK,Central Arkansas Bears,CARK|Central Arkansas|Central Arkansas Bears
 CCAR,ncaaf,Coastal Carolina Chanticleers,Coastal Carolina,Chanticleers,CCAR,Coastal Carolina Chanticleers,CCAR|Coastal Carolina|Coastal Carolina Chanticleers
 CCSU,ncaaf,Central Connecticut Blue Devils,Central Connecticut St.,e Devils,CCSU,Central Connecticut Blue Devils,CCSU|Central Connecticut Blue Devils|Central Connecticut St.
 CHAR,ncaaf,Charlotte 49ers,Charlotte,49ers,CHAR,Charlotte 49ers,CHAR|Charlotte|Charlotte 49ers
@@ -107,6 +109,7 @@ IND,ncaaf,Indiana Hoosiers,Indiana,Hoosiers,IND,Indiana Hoosiers,IND|Indiana|Ind
 INST,ncaaf,Indiana State Sycamores,Indiana St.,te Sycamores,INST,Indiana State Sycamores,INST|Indiana St.|Indiana State Sycamores
 IOWA,ncaaf,Iowa Hawkeyes,Iowa,Hawkeyes,IOWA,Iowa Hawkeyes,IOWA|Iowa|Iowa Hawkeyes
 ISU,ncaaf,Iowa State Cyclones,Iowa St.,te Cyclones,ISU,Iowa State Cyclones,ISU|Iowa St.|Iowa State Cyclones
+IW,ncaaf,Incarnate Word Cardinals,Incarnate Word,Cardinals,IW,Incarnate Word Cardinals,IW|Incarnate Word|Incarnate Word Cardinals
 JMU,ncaaf,James Madison Dukes,James Madison,Dukes,JMU,James Madison Dukes,JMU|James Madison|James Madison Dukes
 JVST,ncaaf,Jacksonville State Gamecocks,Jacksonville St.,te Gamecocks,JVST,Jacksonville State Gamecocks,JVST|Jacksonville St.|Jacksonville State Gamecocks
 KENN,ncaaf,Kennesaw State Owls,Kennesaw St.,te Owls,KENN,Kennesaw State Owls,KENN|Kennesaw St.|Kennesaw State Owls
@@ -122,6 +125,7 @@ LOU,ncaaf,Louisville Cardinals,Louisville,Cardinals,LOU,Louisville Cardinals,LOU
 LSU,ncaaf,LSU Tigers,LSU,Tigers,LSU,LSU Tigers,LSU|LSU Tigers
 LT,ncaaf,Louisiana Tech Bulldogs,Louisiana Tech,Bulldogs,LT,Louisiana Tech Bulldogs,LT|Louisiana Tech|Louisiana Tech Bulldogs
 MASS,ncaaf,UMass Minutemen,UMass,Minutemen,MASS,UMass Minutemen,MASS|UMass|UMass Minutemen
+MCNS,ncaaf,McNeese State Cowboys,McNeese,State Cowboys,MCNS,McNeese State Cowboys,MCNS|McNeese|McNeese State Cowboys
 MD,ncaaf,Maryland Terrapins,Maryland,Terrapins,MD,Maryland Terrapins,MD|Maryland|Maryland Terrapins
 ME,ncaaf,Maine Black Bears,Maine,Black Bears,ME,Maine Black Bears,ME|Maine|Maine Black Bears
 MEM,ncaaf,Memphis Tigers,Memphis,Tigers,MEM,Memphis Tigers,MEM|Memphis|Memphis Tigers
@@ -148,6 +152,7 @@ MVSU,ncaaf,Mississippi Valley State Delta Devils,Mississippi Valley St.,te Delta
 NAU,ncaaf,Northern Arizona Lumberjacks,Northern Arizona,Lumberjacks,NAU,Northern Arizona Lumberjacks,NAU|Northern Arizona|Northern Arizona Lumberjacks
 NAVY,ncaaf,Navy Midshipmen,Navy,Midshipmen,NAVY,Navy Midshipmen,NAVY|Navy|Navy Midshipmen
 NCAT,ncaaf,North Carolina A&T Aggies,North Carolina A&T,Aggies,NCAT,North Carolina A&T Aggies,NCAT|North Carolina A&T|North Carolina A&T Aggies
+NCCU,ncaaf,North Carolina Central Eagles,North Carolina Central,Eagles,NCCU,North Carolina Central Eagles,NCCU|North Carolina Central|North Carolina Central Eagles
 NCST,ncaaf,NC State Wolfpack,North Carolina St.,NC State Wolfpack,NCST,NC State Wolfpack,NC State Wolfpack|NCST|North Carolina St.
 ND,ncaaf,Notre Dame Fighting Irish,Notre Dame,Fighting Irish,ND,Notre Dame Fighting Irish,ND|Notre Dame|Notre Dame Fighting Irish
 NDSU,ncaaf,North Dakota State Bison,North Dakota St.,te Bison,NDSU,North Dakota State Bison,NDSU|North Dakota St.|North Dakota State Bison
@@ -177,6 +182,7 @@ RICH,ncaaf,Richmond Spiders,Richmond,Spiders,RICH,Richmond Spiders,RICH|Richmond
 RMU,ncaaf,Robert Morris Colonials,Robert Morris,Colonials,RMU,Robert Morris Colonials,RMU|Robert Morris|Robert Morris Colonials
 RUTG,ncaaf,Rutgers Scarlet Knights,Rutgers,Scarlet Knights,RUTG,Rutgers Scarlet Knights,RUTG|Rutgers|Rutgers Scarlet Knights
 SAC,ncaaf,Sacramento State Hornets,Sacramento St.,te Hornets,SAC,Sacramento State Hornets,SAC|Sacramento St.|Sacramento State Hornets
+SAM,ncaaf,Samford Bulldogs,Samford,Bulldogs,SAM,Samford Bulldogs,SAM|Samford|Samford Bulldogs
 SCAR,ncaaf,South Carolina Gamecocks,South Carolina,Gamecocks,SCAR,South Carolina Gamecocks,SCAR|South Carolina|South Carolina Gamecocks
 SDAK,ncaaf,South Dakota Coyotes,South Dakota,Coyotes,SDAK,South Dakota Coyotes,SDAK|South Dakota|South Dakota Coyotes
 SDST,ncaaf,South Dakota State Jackrabbits,South Dakota St.,te Jackrabbits,SDST,South Dakota State Jackrabbits,SDST|South Dakota St.|South Dakota State Jackrabbits
@@ -253,6 +259,7 @@ WEBB,ncaaf,Gardner-Webb Runnin Bulldogs,Gardner-Webb,Runnin Bulldogs,WEBB,Gardne
 WIS,ncaaf,Wisconsin Badgers,Wisconsin,Badgers,WIS,Wisconsin Badgers,WIS|Wisconsin|Wisconsin Badgers
 WIU,ncaaf,Western Illinois Leathernecks,Western Illinois,Leathernecks,WIU,Western Illinois Leathernecks,WIU|Western Illinois|Western Illinois Leathernecks
 WKU,ncaaf,Western Kentucky Hilltoppers,Western Kentucky,Hilltoppers,WKU,Western Kentucky Hilltoppers,WKU|Western Kentucky|Western Kentucky Hilltoppers
+WM,ncaaf,William and Mary Tribe,William & Mary,ry Tribe,WM,William and Mary Tribe,WM|William & Mary|William and Mary Tribe
 WMU,ncaaf,Western Michigan Broncos,Western Michigan,Broncos,WMU,Western Michigan Broncos,WMU|Western Michigan|Western Michigan Broncos
 WOF,ncaaf,Wofford Terriers,Wofford,Terriers,WOF,Wofford Terriers,WOF|Wofford|Wofford Terriers
 WSU,ncaaf,Washington State Cougars,Washington St.,te Cougars,WSU,Washington State Cougars,WSU|Washington St.|Washington State Cougars
@@ -263,9 +270,7 @@ AAMU,ncaaf,Alabama A&M,Alabama A&M,,AAMU,,AAMU
 ALSU,ncaaf,Albany State Golden Rams,Albany State Golden Rams,,ALSU,,ALSU
 AUSC,ncaaf,Anderson (SC) Trojans,Anderson (SC) Trojans,,AUSC,,AUSC
 BRWN,ncaaf,Brown,Brown,,BRWN,,BRWN
-BUCK,ncaaf,Bucknell,Bucknell,,BUCK,,BUCK
 BUT,ncaaf,Butler,Butler,,BUT,,BUT
-CARK,ncaaf,Central Arkansas,Central Arkansas,,CARK,,CARK
 CAU,ncaaf,Clark Atlanta Panthers,Clark Atlanta Panthers,,CAU,,CAU
 CHAT,ncaaf,Chattanooga,Chattanooga,,CHAT,,CHAT
 CHS,ncaaf,Chicago St.,Chicago St.,,CHS,,CHS
@@ -286,18 +291,15 @@ GC,ncaaf,Georgetown College Tigers,Georgetown College Tigers,,GC,,GC
 GSC,ncaaf,Glenville State College Pioneers,Glenville State College Pioneers,,GSC,,GSC
 GTWN,ncaaf,Georgetown,Georgetown,,GTWN,,GTWN
 HARV,ncaaf,Harvard,Harvard,,HARV,,HARV
-IW,ncaaf,Incarnate Word,Incarnate Word,,IW,,IW
 JKST,ncaaf,Jackson St.,Jackson St.,,JKST,,JKST
 KCU,ncaaf,Kentucky Christian Knights,Kentucky Christian Knights,,KCU,,KCU
 LAWT,ncaaf,Lawrence Tech Blue Devils,Lawrence Tech Blue Devils,,LAWT,,LAWT
 LC,ncaaf,Lane Dragons,Lane Dragons,,LC,,LC
 LEH,ncaaf,Lehigh,Lehigh,,LEH,,LEH
 MC,ncaaf,Morehouse Maroon Tigers,Morehouse Maroon Tigers,,MC,,MC
-MCNS,ncaaf,McNeese,McNeese,,MCNS,,MCNS
 MILES,ncaaf,Miles Golden Bears,Miles Golden Bears,,MILES,,MILES
 MORE,ncaaf,Morehead St.,Morehead St.,,MORE,,MORE
 MRST,ncaaf,Marist,Marist,,MRST,,MRST
-NCCU,ncaaf,North Carolina Central,North Carolina Central,,NCCU,,NCCU
 NHC,ncaaf,New Haven,New Haven,,NHC,,NHC
 NWIA,ncaaf,Northwestern (IA) Red Raiders,Northwestern (IA) Red Raiders,,NWIA,,NWIA
 OHDU,ncaaf,Ohio Dominican Panthers,Ohio Dominican Panthers,,OHDU,,OHDU
@@ -306,7 +308,6 @@ PENN,ncaaf,Penn,Penn,,PENN,,PENN
 PRE,ncaaf,Presbyterian,Presbyterian,,PRE,,PRE
 PRIN,ncaaf,Princeton,Princeton,,PRIN,,PRIN
 ROOS,ncaaf,Roosevelt,Roosevelt,,ROOS,,ROOS
-SAM,ncaaf,Samford,Samford,,SAM,,SAM
 SAV,ncaaf,Savannah State Tigers,Savannah State Tigers,,SAV,,SAV
 SCST,ncaaf,South Carolina St.,South Carolina St.,,SCST,,SCST
 SCSU,ncaaf,Southern Connecticut State Owls,Southern Connecticut State Owls,,SCSU,,SCSU
@@ -325,7 +326,6 @@ UVAW,ncaaf,UVA Wise Cavaliers,UVA Wise Cavaliers,,UVAW,,UVAW
 UWFL,ncaaf,West Florida,West Florida,,UWFL,,UWFL
 VALP,ncaaf,Valparaiso,Valparaiso,,VALP,,VALP
 VLB,ncaaf,Virginia-Lynchburg Dragons,Virginia-Lynchburg Dragons,,VLB,,VLB
-WM,ncaaf,William & Mary,William & Mary,,WM,,WM
 WSSU,ncaaf,Winston-Salem State Rams,Winston-Salem State Rams,,WSSU,,WSSU
 WVSU,ncaaf,West Virginia State Yellow Jackets,West Virginia State Yellow Jackets,,WVSU,,WVSU
 YALE,ncaaf,Yale,Yale,,YALE,,YALE
