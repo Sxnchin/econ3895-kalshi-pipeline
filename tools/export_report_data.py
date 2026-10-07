@@ -26,7 +26,17 @@ def main() -> int:
             cast(kalshi_spread as double), game_uid, cast(kalshi_lag_min as double),
             cast(book_lag_min as double), kalshi_close_src
           from paired_closing where closing_offset_min=5 and outcome_win is not null
-            and kalshi_close_price is not null and book_implied_devig is not null""")
+            and kalshi_close_price is not null and book_implied_devig is not null
+            -- Quality gate: a "close" more than 60 min before the cutoff is not a
+            -- closing line. Every row this removes (verified 2026-10-06) is a game
+            -- where all books had pulled the moneyline before kickoff, and all are
+            -- extreme longshots -- so they would contaminate exactly the tail the
+            -- favorite-longshot test is about.
+            and kalshi_lag_min <= 60 and book_lag_min <= 60""")
+        out["excluded_pulled"] = q("""select count(distinct game_uid) from paired_closing
+          where closing_offset_min=5 and outcome_win is not null
+            and kalshi_close_price is not null and book_implied_devig is not null
+            and (kalshi_lag_min > 60 or book_lag_min > 60)""")[0][0]
         out["n_obs"], out["n_games"] = len(rows), len(rows)//2
         out["by_league"] = {lg: {"obs": sum(1 for r in rows if r[0]==lg),
                                 "games": sum(1 for r in rows if r[0]==lg)//2}

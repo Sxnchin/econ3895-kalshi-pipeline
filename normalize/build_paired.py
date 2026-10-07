@@ -101,6 +101,12 @@ PAIRED_KEY = ("game_uid", "team_id", "closing_offset_min")
 # no book uses, and it is checked for, not guessed at, downstream.
 CONSENSUS_BOOK_KEY = "consensus"
 
+# A book's quote competes for the closing line only if it was observed within
+# this many minutes of the cutoff. Sixty is generous next to the 4-7 minute
+# median lag the collectors achieve, and tight next to the multi-day staleness
+# it exists to exclude.
+MAX_BOOK_STALENESS_MIN = 60
+
 # Tolerance for the "sums to exactly 1" assertions. The de-vig re-normalises to
 # machine precision, so anything above this is a real defect, not float noise.
 SUM_TOL = 1e-9
@@ -632,6 +638,23 @@ def _book_side(g: dict, off: int, teams: Sequence[str], b_close: dict,
             out.misses.append(Miss(g["game_uid"], off, team, "book",
                                    "book_quotes_one_sided_only"))
         return {}
+
+    # Freshness gate. A book that last quoted days before kickoff is not a
+    # closing line, and must not be allowed to (a) win the primary slot just by
+    # being preferred, or (b) sit in the consensus median beside books that
+    # quoted minutes before the cutoff. Both happened: NYJ-TEN 2026-09-13 was
+    # priced off betonlineag's quote from Sept 10 while DraftKings, FanDuel,
+    # Caesars and three others had all quoted 4 minutes before the cutoff.
+    # When NO book is fresh the full set is kept so the row still carries a
+    # price, and book_lag_min reports the staleness honestly.
+    cutoff = g["_commence"] - dt.timedelta(minutes=off)
+    def _staleness(q):
+        newest = max(_aware(q[t]["observed_utc"]) for t in teams)
+        return (cutoff - newest).total_seconds() / 60.0
+    fresh = {bk: q for bk, q in complete.items()
+             if _staleness(q) <= MAX_BOOK_STALENESS_MIN}
+    if fresh:
+        complete = fresh
 
     devigged: dict[str, dict[str, float]] = {}
     overrounds: dict[str, float] = {}

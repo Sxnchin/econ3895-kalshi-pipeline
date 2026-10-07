@@ -528,6 +528,14 @@ document.getElementById('sample-note').innerHTML = `
   book quotes sit 4.4 minutes behind their cutoff, tighter than a typical live capture. A
   persistent host and an external dead-man's switch are the outstanding fixes.</div>
 
+  <div class="note" data-tone="warn"><strong>${D.excluded_pulled} games excluded: the
+  bookmakers pulled the line.</strong> In these games every book had taken its moneyline
+  off the board before kickoff, so the latest book price was hours or days old rather
+  than a closing line. All of them are extreme longshots that Kalshi was still quoting,
+  which is itself a finding: the exchange keeps pricing exactly the games bookmakers stop
+  pricing. They are left out of every statistic on this page, and the effect holds
+  without them.</div>
+
   <div class="note"><strong>Matching is deterministic, never fuzzy.</strong>
   Every game is keyed on an unordered team pair plus the Eastern-time date. A team string
   that does not resolve through the crosswalk is queued for review, never guessed and never
