@@ -118,6 +118,7 @@ class Summary:
     settled_without_result: Counter = field(default_factory=Counter)
     result_without_settled_status: Counter = field(default_factory=Counter)
     scalar_value_surprise: Counter = field(default_factory=Counter)
+    scalar_void: Counter = field(default_factory=Counter)
     market_rows: int = 0
     quote_rows: int = 0
     settlement_rows: int = 0
@@ -343,10 +344,34 @@ def _ingest_settlement(rec: dict, ticker: str, observed, settlements: dict,
         return
 
     value = _price(rec, "settlement_value")
+    outcome = OUTCOME_WIN[result]
     if result == "scalar" and value is not None and value != Decimal("0.5000"):
-        # Ties are a research decision, not a rounding detail (§4): flag any
-        # scalar that did not settle at $0.50 instead of bucketing it silently.
+        # A scalar is NOT always a tie. Kalshi's rules resolve a game that is not
+        # completed normally "to a fair price", e.g. KXNCAAFGAME-26OCT17CHSOCLEM
+        # settled 0.98 / 0.02 and KXNCAAFGAME-26AUG27LAFGTWN 0.48 / 0.52. Mapping
+        # those to 0.5 invented a coin-flip result for a game that never had a
+        # normal finish, and still summed to 1, so no assertion caught it. A
+        # fair-price resolution is a pricing decision, not an outcome: the
+        # settlement is kept on record, but outcome_win stays NULL so the game
+        # leaves the outcome sample instead of entering it as a fake tie.
         summary.scalar_value_surprise[f"{ticker}:{value}"] += 1
+        outcome = None
+    elif result == "scalar":
+        # A $0.50 scalar is a TIE only if the market closed on or after game
+        # day. Kalshi also settles at $0.50 when it VOIDS a market: on
+        # 2026-10-06 it closed and refunded ~25 Oct 17 NCAAF markets
+        # (KXNCAAFGAME-26OCT17CINWVU and others) eleven days before kickoff,
+        # and every one of those games was then played to a decisive result
+        # (WVU 45-42, Florida 27-24, ...). College football cannot tie at all.
+        # Treating those refunds as 0.5 outcomes would have planted ~25 fake
+        # ties in the sample, and they still sum to 1, so no assertion fires.
+        # The game date is read from the event ticker; the close from Kalshi's
+        # own close_time, so the rule needs no outside source.
+        game_day = timeutil.ticker_date_to_et_date(rec.get("event_ticker") or "")
+        closed = timeutil.parse_utc(rec.get("close_time"))
+        if not game_day or closed is None or closed.date().isoformat() < game_day:
+            summary.scalar_void[f"{ticker}:closed {closed and closed.date()}"] += 1
+            outcome = None
 
     prior = settlements.get(ticker)
     if prior is not None and prior["_observed"] > observed:
@@ -355,7 +380,7 @@ def _ingest_settlement(rec: dict, ticker: str, observed, settlements: dict,
         "market_ticker": ticker,
         "result": result,
         "settlement_value": value,
-        "outcome_win": OUTCOME_WIN[result],
+        "outcome_win": outcome,
         "settled_at_utc": utc_naive(rec.get("settlement_ts")),
         "status": rec.get("status") or None,
         "_observed": observed,
@@ -592,6 +617,7 @@ def _report(s: Summary, *, dry_run: bool) -> None:
     _print_counter("settled, no result", s.settled_without_result)
     _print_counter("result, not settled", s.result_without_settled_status)
     _print_counter("scalar not at $0.50", s.scalar_value_surprise)
+    _print_counter("scalar void (closed before game)", s.scalar_void)
     if s.unrecognised_payloads:
         print(f"  {'unrecognised payloads':<28} {s.unrecognised_payloads:>7}")
 

@@ -271,3 +271,32 @@ class TestLock:
             pass
         with single_instance("pytest_lock_b"):
             pass    # must not raise
+
+
+# --------------------------------------------------------------------------
+# Scalar settlements are NOT all ties. Verified live 2026-10-19: Kalshi voided
+# ~25 Oct 17 NCAAF markets on Oct 6 at $0.50, and every game was then played to
+# a decisive result. A refund must never enter the sample as a 0.5 outcome.
+# --------------------------------------------------------------------------
+class TestScalarVoidVsTie:
+    def _settle(self, ticker, event, close, value):
+        from collections import defaultdict
+        from normalize.load_kalshi import Summary, _ingest_settlement
+        rec = {"status": "finalized", "result": "scalar", "event_ticker": event,
+               "close_time": close, "settlement_value_dollars": value}
+        out, summ = {}, Summary()
+        _ingest_settlement(rec, ticker, parse_utc("2026-10-19T00:00:00Z"), out, summ)
+        return out[ticker]["outcome_win"]
+
+    def test_market_voided_before_its_game_is_not_an_outcome(self):
+        assert self._settle("KXNCAAFGAME-26OCT17CINWVU-CIN", "KXNCAAFGAME-26OCT17CINWVU",
+                            "2026-10-06T01:29:15Z", "0.5000") is None
+
+    def test_half_settlement_after_the_game_is_a_tie(self):
+        from decimal import Decimal
+        assert self._settle("KXNFLGAME-26OCT11NYGWAS-NYG", "KXNFLGAME-26OCT11NYGWAS",
+                            "2026-10-11T20:50:45Z", "0.5000") == Decimal("0.50")
+
+    def test_fair_price_off_half_is_not_an_outcome(self):
+        assert self._settle("KXNCAAFGAME-26OCT17CHSOCLEM-CLEM", "KXNCAAFGAME-26OCT17CHSOCLEM",
+                            "2026-10-18T03:00:00Z", "0.9800") is None

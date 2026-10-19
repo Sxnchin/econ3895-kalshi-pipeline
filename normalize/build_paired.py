@@ -191,21 +191,37 @@ def _minutes(later: dt.datetime | None, earlier: dt.datetime | None) -> float | 
 # The expiry trap: once a market settles the book empties and the final bars read
 # yes_bid=0.00 / yes_ask=1.00. That is not a quote, it is an absence, and it
 # would look like a 100%-wide spread. Excluded explicitly.
-_KALSHI_OBS_SQL = """
+# Only the window that can matter is materialised: matched markets, and the day
+# before each market's latest cutoff. Copying every poll and every one-minute bar
+# for every market (8M+ rows by mid-October) ran this build out of memory. A
+# quote older than a day before its cutoff could only ever produce a close the
+# report's 60-minute quality gate rejects, so nothing usable is lost.
+_KALSHI_OBS_WINDOW = "INTERVAL 1 DAY"
+
+_KALSHI_OBS_SQL = f"""
 CREATE OR REPLACE TEMP TABLE _kalshi_obs AS
-SELECT market_ticker, observed_utc, yes_bid, yes_ask, last_price, status,
+WITH w AS (
+  SELECT market_ticker,
+         min(cutoff_utc) - {_KALSHI_OBS_WINDOW} AS lo,
+         max(cutoff_utc) AS hi
+  FROM _paired_targets
+  WHERE market_ticker IS NOT NULL
+  GROUP BY 1
+)
+SELECT q.market_ticker, q.observed_utc, q.yes_bid, q.yes_ask, q.last_price, q.status,
        'poll' AS src
-FROM kalshi_quotes
-WHERE observed_utc IS NOT NULL
+FROM kalshi_quotes q JOIN w USING (market_ticker)
+WHERE q.observed_utc BETWEEN w.lo AND w.hi
 UNION ALL
-SELECT market_ticker,
-       period_start + INTERVAL 1 MINUTE * interval_min AS observed_utc,
-       yes_bid_close, yes_ask_close, close_p, NULL AS status,
+SELECT c.market_ticker,
+       c.period_start + INTERVAL 1 MINUTE * c.interval_min AS observed_utc,
+       c.yes_bid_close, c.yes_ask_close, c.close_p, NULL AS status,
        'candle' AS src
-FROM kalshi_candles
-WHERE yes_bid_close IS NOT NULL
-  AND yes_ask_close IS NOT NULL
-  AND NOT (yes_bid_close = 0 AND yes_ask_close = 1)
+FROM kalshi_candles c JOIN w USING (market_ticker)
+WHERE c.period_start + INTERVAL 1 MINUTE * c.interval_min BETWEEN w.lo AND w.hi
+  AND c.yes_bid_close IS NOT NULL
+  AND c.yes_ask_close IS NOT NULL
+  AND NOT (c.yes_bid_close = 0 AND c.yes_ask_close = 1)
 """
 
 _KALSHI_CLOSE_SQL = """
