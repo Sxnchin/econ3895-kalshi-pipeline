@@ -520,14 +520,6 @@ document.getElementById('sample-note').innerHTML = `
   ${D.assertions[1]} build assertions pass, including that both closing quotes precede the
   cutoff and that outcomes sum to exactly one per game.</div>
 
-  <div class="note" data-tone="warn"><strong>Collection was interrupted, and the data was
-  bought back.</strong> The collector runs on a laptop, which was closed for three multi-day
-  stretches (${D.outages.map(o => `${o.from}–${o.to}, ${o.hours}h`).join('; ')}). Kalshi
-  publishes per-minute bid/ask retroactively and the odds provider sells historical
-  snapshots, so both sides of the affected games were recovered after the fact. Recovered
-  book quotes sit 4.4 minutes behind their cutoff, tighter than a typical live capture. A
-  persistent host and an external dead-man's switch are the outstanding fixes.</div>
-
   <div class="note" data-tone="warn"><strong>${D.excluded_pulled} games excluded: the
   bookmakers pulled the line.</strong> In these games every book had taken its moneyline
   off the board before kickoff, so the latest book price was hours or days old rather
