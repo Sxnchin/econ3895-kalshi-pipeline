@@ -1,537 +1,626 @@
 <title>Closing Line Calibration</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap">
 
-<script id="report-data" type="application/json">{"tables":{"kalshi_markets":2890,"kalshi_quotes":7155544,"kalshi_candles":9508952,"kalshi_settlements":2390,"odds_events":920,"book_quotes":948644,"game_results":920,"game_crosswalk":1621,"paired_closing":5952},"tiers":{"1":674,"2":70,"3":12,"4":865},"excluded_pulled":39,"n_obs":1162,"n_games":581,"by_league":{"ncaaf":{"obs":950,"games":475},"nfl":{"obs":212,"games":106}},"span":{"ncaaf":{"lo":"2026-08-29","hi":"2026-10-24"},"nfl":{"lo":"2026-09-09","hi":"2026-10-25"}},"buckets_book":[{"lo":0,"hi":0.05,"n":49,"priced":0.0331,"realized":0.0204},{"lo":0.05,"hi":0.1,"n":81,"priced":0.0704,"realized":0.0247},{"lo":0.1,"hi":0.2,"n":92,"priced":0.1539,"realized":0.0978},{"lo":0.2,"hi":0.35,"n":171,"priced":0.2754,"realized":0.3158},{"lo":0.35,"hi":0.5,"n":186,"priced":0.4238,"realized":0.379},{"lo":0.5,"hi":0.65,"n":190,"priced":0.5746,"realized":0.6184},{"lo":0.65,"hi":0.8,"n":171,"priced":0.7246,"realized":0.6842},{"lo":0.8,"hi":0.9,"n":91,"priced":0.8455,"realized":0.9011},{"lo":0.9,"hi":1.01,"n":131,"priced":0.9433,"realized":0.9771}],"buckets_kalshi":[{"lo":0,"hi":0.05,"n":85,"priced":0.0228,"realized":0.0118},{"lo":0.05,"hi":0.1,"n":58,"priced":0.0736,"realized":0.0517},{"lo":0.1,"hi":0.2,"n":89,"priced":0.156,"realized":0.1573},{"lo":0.2,"hi":0.35,"n":164,"priced":0.2732,"realized":0.2927},{"lo":0.35,"hi":0.5,"n":182,"priced":0.4225,"realized":0.3819},{"lo":0.5,"hi":0.65,"n":187,"priced":0.5749,"realized":0.6016},{"lo":0.65,"hi":0.8,"n":165,"priced":0.7262,"realized":0.7212},{"lo":0.8,"hi":0.9,"n":87,"priced":0.8437,"realized":0.8506},{"lo":0.9,"hi":1.01,"n":145,"priced":0.9559,"realized":0.9655}],"brier":{"kalshi":0.16022,"book":0.16063},"hist":[{"lo":0.0,"ncaaf":130,"nfl":0},{"lo":0.1,"ncaaf":85,"nfl":7},{"lo":0.2,"ncaaf":89,"nfl":24},{"lo":0.3,"ncaaf":77,"nfl":34},{"lo":0.4,"ncaaf":92,"nfl":41},{"lo":0.5,"ncaaf":96,"nfl":41},{"lo":0.6,"ncaaf":77,"nfl":34},{"lo":0.7,"ncaaf":89,"nfl":24},{"lo":0.8,"ncaaf":84,"nfl":7},{"lo":0.9,"ncaaf":131,"nfl":0}],"tail":{"0.2":{"n":222,"ncaaf":215,"nfl":7,"expected":21.48,"observed":12,"z":-2.19,"p":0.03},"0.1":{"n":130,"ncaaf":130,"nfl":0,"expected":7.33,"observed":3,"z":-1.65,"p":0.125},"0.05":{"n":49,"ncaaf":49,"nfl":0,"expected":1.62,"observed":1,"z":-0.5,"p":1.0}},"cost":{"kalshi":0.01,"book":0.04,"spread":0.01},"edge":{"mean":0.00052,"t":0.84,"p":0.402,"n":581},"lag":{"kalshi":0.0,"book":4.4},"assertions":[8,8],"agree":{"None":362,"True":922},"collection":{"first":"Aug 28","last":"Oct 27","days":60.0},"outages":[{"from":"Oct 08","to":"Oct 19","hours":277},{"from":"Sep 04","to":"Sep 09","hours":131},{"from":"Oct 22","to":"Oct 27","hours":105}],"raw_files":{"odds_snapshot":1365,"kalshi_markets":7543,"kalshi_candles":54801,"scores":93},"teams":{"nfl":32,"ncaaf":298},"generated":"2026-10-27 01:54 UTC"}</script>
+<script id="report-data" type="application/json">{"tables":{"kalshi_markets":2890,"kalshi_quotes":7155544,"kalshi_candles":9508952,"kalshi_settlements":2390,"odds_events":920,"book_quotes":948644,"game_results":920,"game_crosswalk":1621,"paired_closing":5952},"tiers":{"1":674,"2":70,"3":12,"4":865},"excluded_pulled":39,"n_obs":1162,"n_games":581,"by_league":{"ncaaf":{"obs":950,"games":475},"nfl":{"obs":212,"games":106}},"span":{"nfl":{"lo":"2026-09-09","hi":"2026-10-25"},"ncaaf":{"lo":"2026-08-29","hi":"2026-10-24"}},"buckets_book":[{"lo":0,"hi":0.05,"n":49,"priced":0.0331,"realized":0.0204},{"lo":0.05,"hi":0.1,"n":81,"priced":0.0704,"realized":0.0247},{"lo":0.1,"hi":0.2,"n":92,"priced":0.1539,"realized":0.0978},{"lo":0.2,"hi":0.35,"n":171,"priced":0.2754,"realized":0.3158},{"lo":0.35,"hi":0.5,"n":186,"priced":0.4238,"realized":0.379},{"lo":0.5,"hi":0.65,"n":190,"priced":0.5746,"realized":0.6184},{"lo":0.65,"hi":0.8,"n":171,"priced":0.7246,"realized":0.6842},{"lo":0.8,"hi":0.9,"n":91,"priced":0.8455,"realized":0.9011},{"lo":0.9,"hi":1.01,"n":131,"priced":0.9433,"realized":0.9771}],"buckets_kalshi":[{"lo":0,"hi":0.05,"n":85,"priced":0.0228,"realized":0.0118},{"lo":0.05,"hi":0.1,"n":58,"priced":0.0736,"realized":0.0517},{"lo":0.1,"hi":0.2,"n":89,"priced":0.156,"realized":0.1573},{"lo":0.2,"hi":0.35,"n":164,"priced":0.2732,"realized":0.2927},{"lo":0.35,"hi":0.5,"n":182,"priced":0.4225,"realized":0.3819},{"lo":0.5,"hi":0.65,"n":187,"priced":0.5749,"realized":0.6016},{"lo":0.65,"hi":0.8,"n":165,"priced":0.7262,"realized":0.7212},{"lo":0.8,"hi":0.9,"n":87,"priced":0.8437,"realized":0.8506},{"lo":0.9,"hi":1.01,"n":145,"priced":0.9559,"realized":0.9655}],"brier":{"kalshi":0.16022,"book":0.16063},"hist":[{"lo":0.0,"ncaaf":130,"nfl":0},{"lo":0.1,"ncaaf":85,"nfl":7},{"lo":0.2,"ncaaf":89,"nfl":24},{"lo":0.3,"ncaaf":77,"nfl":34},{"lo":0.4,"ncaaf":92,"nfl":41},{"lo":0.5,"ncaaf":96,"nfl":41},{"lo":0.6,"ncaaf":77,"nfl":34},{"lo":0.7,"ncaaf":89,"nfl":24},{"lo":0.8,"ncaaf":84,"nfl":7},{"lo":0.9,"ncaaf":131,"nfl":0}],"tail":{"0.2":{"n":222,"ncaaf":215,"nfl":7,"expected":21.48,"observed":12,"z":-2.19,"p":0.03},"0.1":{"n":130,"ncaaf":130,"nfl":0,"expected":7.33,"observed":3,"z":-1.65,"p":0.125},"0.05":{"n":49,"ncaaf":49,"nfl":0,"expected":1.62,"observed":1,"z":-0.5,"p":1.0}},"cost":{"kalshi":0.01,"book":0.04,"spread":0.01},"edge":{"mean":0.00052,"t":0.84,"p":0.402,"n":581},"lag":{"kalshi":0.0,"book":4.4},"weekly":[{"week":"2026-08-24","ncaaf":8,"nfl":0,"cum":8,"tail":2},{"week":"2026-08-31","ncaaf":78,"nfl":0,"cum":86,"tail":62},{"week":"2026-09-07","ncaaf":72,"nfl":15,"cum":173,"tail":44},{"week":"2026-09-14","ncaaf":63,"nfl":16,"cum":252,"tail":35},{"week":"2026-09-21","ncaaf":65,"nfl":16,"cum":333,"tail":25},{"week":"2026-09-28","ncaaf":57,"nfl":16,"cum":406,"tail":23},{"week":"2026-10-05","ncaaf":57,"nfl":15,"cum":478,"tail":13},{"week":"2026-10-12","ncaaf":19,"nfl":14,"cum":511,"tail":6},{"week":"2026-10-19","ncaaf":56,"nfl":14,"cum":581,"tail":12}],"zpath":[{"week":"2026-08-24","n":2,"z":-0.31},{"week":"2026-08-31","n":64,"z":-0.35},{"week":"2026-09-07","n":108,"z":-0.98},{"week":"2026-09-14","n":143,"z":-1.44},{"week":"2026-09-21","n":168,"z":-2.01},{"week":"2026-09-28","n":191,"z":-2.61},{"week":"2026-10-05","n":204,"z":-2.42},{"week":"2026-10-12","n":210,"z":-2.06},{"week":"2026-10-19","n":222,"z":-2.19}],"games_last7":70,"coverage":{"settled_rows":1284,"both_priced":1240},"assertions":[8,8],"agree":{"True":922,"None":362},"collection":{"first":"Aug 28","last":"Oct 27","days":60.0},"outages":[{"from":"Oct 08","to":"Oct 19","hours":277},{"from":"Sep 04","to":"Sep 09","hours":131},{"from":"Oct 22","to":"Oct 27","hours":105}],"raw_files":{"odds_snapshot":1365,"kalshi_markets":7547,"kalshi_candles":54801,"scores":93},"teams":{"nfl":32,"ncaaf":298},"generated":"2026-10-27 02:04 UTC"}</script>
 
 <style>
 @layer tokens, base, layout, components;
 
 @layer tokens {
-  /* Committed to a single dark palette on purpose. This page is read as a
-     standalone file and emailed around, where there is no host theme to follow,
-     so every colour is painted explicitly rather than inherited. */
+  /* Single committed dark palette (shadcn zinc). The page is emailed and
+     embedded, so every colour is painted explicitly, never inherited. */
   :root{
     color-scheme: dark;
-    --bg:#0b0b0d; --panel:#131316; --inset:#1b1b1f;
-    --ink:#f4f4f5; --ink-2:#b9b9c0; --ink-3:#8a8a93;
-    --line:#2a2a30; --line-2:#42424a;
+    --bg:#09090b; --card:#0c0c0e; --raised:#18181b; --line:#27272a; --line-2:#3f3f46;
+    --fg:#fafafa; --fg-2:#a1a1aa; --fg-3:#71717a;
     --kalshi:#3987e5; --book:#d95926; --ncaaf:#199e70; --nfl:#c98500;
-    --good:#0ca30c; --warn:#fab219; --crit:#d03b3b;
-    --lift:0 0 0 1px var(--line), 0 2px 8px -4px rgb(0 0 0 / .7);
-
-    --sans:"Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-    --mono:"JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-
-    --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:72px;
-    --r:10px; --r-sm:6px;
-    --measure:62ch;
+    --good:#22c55e; --warn:#fab219;
+    --sans:"Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:"Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    --r:12px; --side:236px;
   }
 }
 
 @layer base {
   *,*::before,*::after{ box-sizing:border-box; }
   html{ -webkit-text-size-adjust:100%; }
-  @media (prefers-reduced-motion: no-preference){ html{ scroll-behavior:smooth; } }
-  body{
-    margin:0; background:var(--bg); color:var(--ink);
-    font-family:var(--sans); font-size:17px; line-height:1.62;
-    font-feature-settings:"cv11","ss01"; -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{ margin:0; font-weight:600; letter-spacing:-.022em; text-wrap:balance; line-height:1.12; }
-  h1{ font-size:clamp(2.1rem,4.4vw,3rem); font-weight:700; letter-spacing:-.032em; }
-  h2{ font-size:clamp(1.4rem,2.4vw,1.75rem); }
-  h3{ font-size:1.05rem; letter-spacing:-.01em; }
+  body{ margin:0; background:var(--bg); color:var(--fg); font-family:var(--sans);
+    font-size:14px; line-height:1.55; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3{ margin:0; font-weight:600; letter-spacing:-.02em; text-wrap:balance; }
   p{ margin:0; text-wrap:pretty; }
-  ul{ margin:0; padding-left:1.1em; display:grid; gap:var(--s2); }
-  li::marker{ color:var(--ink-3); }
-  a{ color:var(--kalshi); text-underline-offset:3px; }
   svg{ display:block; max-width:100%; height:auto; }
-  :focus-visible{ outline:2px solid var(--kalshi); outline-offset:3px; border-radius:3px; }
-  ::selection{ background:color-mix(in srgb,var(--kalshi) 22%,transparent); }
+  a{ color:inherit; text-decoration:none; }
+  :focus-visible{ outline:2px solid var(--kalshi); outline-offset:2px; border-radius:6px; }
+  ::selection{ background:color-mix(in srgb,var(--kalshi) 30%,transparent); }
 }
 
 @layer layout {
-  .shell{ max-width:1120px; margin-inline:auto; padding:0 clamp(16px,3.5vw,28px); }
-  main{ display:grid; gap:var(--s8); padding-block:var(--s7) var(--s8); }
-  section{ display:grid; gap:var(--s5); scroll-margin-block-start:76px; }
-  .head{ display:grid; gap:var(--s3); max-width:var(--measure); }
-  .grid-2{ display:grid; gap:var(--s4); grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+  .app{ display:grid; grid-template-columns:var(--side) 1fr; min-height:100vh; }
+  aside{ position:sticky; top:0; height:100vh; border-right:1px solid var(--line);
+    display:flex; flex-direction:column; gap:22px; padding:16px 12px; background:var(--bg); }
+  main{ min-width:0; display:flex; flex-direction:column; }
+  .content{ padding:20px clamp(14px,2.4vw,28px) 56px; display:flex; flex-direction:column; gap:28px;
+    max-width:1280px; width:100%; }
+  section{ display:flex; flex-direction:column; gap:12px; scroll-margin-top:72px; }
+  @media (max-width:900px){
+    .app{ grid-template-columns:1fr; }
+    aside{ display:none; }
+  }
 }
 
 @layer components {
-  /* sticky rail */
-  .bar{
-    position:sticky; top:0; z-index:20; background:color-mix(in srgb,var(--bg) 86%,transparent);
-    backdrop-filter:blur(12px); border-bottom:1px solid var(--line);
-  }
-  .bar > div{
-    display:flex; align-items:center; gap:var(--s4); height:60px;
-    font-family:var(--mono); font-size:12.5px; letter-spacing:.02em;
-  }
-  .bar .name{ font-family:var(--sans); font-weight:600; font-size:15px; letter-spacing:-.015em;
-    white-space:nowrap; }
-  .bar nav{ display:flex; gap:var(--s4); margin-left:auto; overflow-x:auto; scrollbar-width:none; }
-  .bar nav::-webkit-scrollbar{ display:none; }
-  .bar nav a{ color:var(--ink-3); text-decoration:none; white-space:nowrap; padding-block:4px;
-    border-bottom:1px solid transparent; }
-  .bar nav a:hover{ color:var(--ink); border-bottom-color:var(--line-2); }
-  @media (max-width:720px){ .bar nav{ display:none; } }
+  /* ---------- sidebar ---------- */
+  .brand{ display:flex; align-items:center; gap:10px; padding:4px 8px; }
+  .logo{ width:30px; height:30px; border-radius:8px; background:var(--fg); color:var(--bg);
+    display:grid; place-items:center; flex:none; }
+  .brand b{ display:block; font-size:13.5px; font-weight:600; letter-spacing:-.01em; }
+  .brand small{ display:block; font-size:11px; color:var(--fg-3); }
+  .ver{ margin-left:auto; font-family:var(--mono); font-size:10px; color:var(--fg-2);
+    border:1px solid var(--line); border-radius:6px; padding:2px 6px; white-space:nowrap; }
+  .group{ display:flex; flex-direction:column; gap:2px; }
+  .group > span{ font-size:11px; color:var(--fg-3); padding:0 10px 6px; letter-spacing:.02em; }
+  .nav{ display:flex; align-items:center; gap:10px; padding:7px 10px; border-radius:8px;
+    color:var(--fg-2); font-size:13.5px; cursor:pointer; transition:background .12s,color .12s; }
+  .nav svg{ width:16px; height:16px; flex:none; }
+  .nav:hover{ background:var(--raised); color:var(--fg); }
+  .nav[aria-current="true"]{ background:var(--fg); color:var(--bg); font-weight:500; }
+  .side-foot{ margin-top:auto; border:1px solid var(--line); border-radius:10px; padding:12px;
+    display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--fg-2); }
+  .side-foot b{ color:var(--fg); font-size:13px; font-weight:600; }
+  .bar-track{ height:6px; border-radius:99px; background:var(--raised); overflow:hidden; }
+  .bar-track i{ display:block; height:100%; background:var(--fg); border-radius:99px; }
 
-  .kicker{ font-family:var(--mono); font-size:11.5px; letter-spacing:.13em; text-transform:uppercase;
-    color:var(--ink-3); }
-  .lede{ font-size:1.2rem; color:var(--ink-2); max-width:58ch; }
+  /* ---------- header ---------- */
+  header.top{ position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:12px;
+    height:56px; padding:0 clamp(14px,2.4vw,28px); border-bottom:1px solid var(--line);
+    background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(10px); }
+  .crumb{ display:flex; align-items:center; gap:8px; font-size:13.5px; color:var(--fg-2); }
+  .crumb b{ color:var(--fg); font-weight:500; }
+  .mnav{ display:none; gap:4px; overflow-x:auto; scrollbar-width:none; }
+  .mnav::-webkit-scrollbar{ display:none; }
+  .mnav a{ font-size:12.5px; color:var(--fg-2); padding:5px 10px; border-radius:7px; white-space:nowrap; }
+  .mnav a[aria-current="true"]{ background:var(--raised); color:var(--fg); }
+  @media (max-width:900px){ .crumb{ display:none; } .mnav{ display:flex; } .hright{ display:none; } }
+  .hright{ margin-left:auto; display:flex; gap:8px; align-items:center; }
+  .badge{ display:inline-flex; align-items:center; gap:6px; font-size:11.5px; font-weight:500;
+    border:1px solid var(--line); border-radius:7px; padding:3px 8px; color:var(--fg-2);
+    background:var(--card); white-space:nowrap; }
+  .badge .dot{ width:6px; height:6px; border-radius:50%; background:var(--good); }
+  .badge.up{ color:var(--good); border-color:color-mix(in srgb,var(--good) 30%,transparent);
+    background:color-mix(in srgb,var(--good) 8%,transparent); }
+  .badge svg{ width:12px; height:12px; }
 
-  /* KPI strip */
-  .kpis{ display:grid; grid-template-columns:repeat(auto-fit,minmax(168px,1fr));
-    border:1px solid var(--line); border-radius:var(--r); overflow:hidden; background:var(--panel); }
-  .kpi{ padding:var(--s4) var(--s5); display:grid; gap:5px; border-right:1px solid var(--line); }
-  .kpi:last-child{ border-right:0; }
-  @media (max-width:640px){ .kpi{ border-right:0; border-bottom:1px solid var(--line); }
-    .kpi:last-child{ border-bottom:0; } }
-  .kpi dt{ font-family:var(--mono); font-size:11px; letter-spacing:.11em; text-transform:uppercase;
-    color:var(--ink-3); }
-  .kpi dd{ margin:0; font-size:2.15rem; font-weight:600; letter-spacing:-.04em; line-height:1;
+  /* ---------- page head ---------- */
+  .ph h1{ font-size:clamp(1.45rem,2.4vw,1.8rem); }
+  .ph p{ color:var(--fg-2); max-width:72ch; margin-top:6px; }
+  .sec-h{ display:flex; align-items:baseline; justify-content:space-between; gap:4px 12px; flex-wrap:wrap; }
+  .sec-h h2{ font-size:1.02rem; }
+  .sec-h p{ color:var(--fg-3); font-size:12.5px; }
+
+  /* ---------- bento ---------- */
+  .bento{ display:grid; gap:1px; background:var(--line); border:1px solid var(--line);
+    border-radius:var(--r); overflow:hidden; }
+  .bento > *{ background:var(--card); min-width:0; }
+  .c4{ grid-template-columns:repeat(4,1fr); }
+  .c3-1{ grid-template-columns:2.2fr 1fr; }
+  .c2{ grid-template-columns:1fr 1fr; }
+  @media (max-width:1080px){ .c4{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:760px){ .c4,.c3-1,.c2{ grid-template-columns:1fr; } }
+
+  .card{ padding:18px 20px; display:flex; flex-direction:column; gap:12px; }
+  .card-h{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .card-h h3{ font-size:13.5px; font-weight:500; }
+  .card-h p{ color:var(--fg-3); font-size:12px; margin-top:2px; }
+  .label{ font-size:12.5px; color:var(--fg-2); display:flex; align-items:center; gap:8px; }
+  .label svg{ width:14px; height:14px; color:var(--fg-3); }
+  .big{ font-size:1.9rem; font-weight:600; letter-spacing:-.035em; line-height:1;
     font-variant-numeric:tabular-nums; }
-  .kpi .sub{ font-size:.85rem; color:var(--ink-3); }
-  .kpi[data-accent] dd{ color:var(--kalshi); }
+  .sub{ font-size:12px; color:var(--fg-3); }
+  .kpi{ gap:10px; }
+  .kpi-row{ display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
+  .spark{ width:96px; height:36px; flex:none; }
 
-  /* panels */
-  .panel{ background:var(--panel); border-radius:var(--r); box-shadow:var(--lift);
-    container-type:inline-size; display:grid; }
-  .panel > header{ display:flex; flex-wrap:wrap; gap:var(--s2) var(--s5); align-items:center;
-    justify-content:space-between; padding:var(--s4) var(--s5); border-bottom:1px solid var(--line); }
-  .panel > .body{ padding:var(--s5); display:grid; gap:var(--s4); }
-  .panel > footer{ padding:var(--s4) var(--s5) var(--s5); border-top:1px solid var(--line);
-    font-size:.95rem; color:var(--ink-2); max-width:76ch; }
-  @container (max-width:520px){ .panel > .body{ padding:var(--s3); } }
+  /* toggle group */
+  .seg{ display:inline-flex; border:1px solid var(--line); border-radius:8px; padding:2px; gap:2px;
+    background:var(--bg); }
+  .seg button{ font:inherit; font-size:12px; color:var(--fg-2); background:none; border:0;
+    padding:4px 10px; border-radius:6px; cursor:pointer; }
+  .seg button[aria-pressed="true"]{ background:var(--raised); color:var(--fg); }
+  .seg button:hover{ color:var(--fg); }
 
-  .legend{ display:flex; gap:var(--s4); flex-wrap:wrap; font-size:.88rem; color:var(--ink-2);
-    font-family:var(--mono); }
+  .legend{ display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--fg-2); }
   .legend span{ display:inline-flex; align-items:center; gap:6px; }
-  .sw{ width:9px; height:9px; border-radius:2px; flex:none; }
+  .sw{ width:8px; height:8px; border-radius:2px; flex:none; display:inline-block; }
 
   /* chart text */
-  .tick{ font-family:var(--mono); font-size:11.5px; fill:var(--ink-3); }
-  .axis{ font-family:var(--sans); font-size:12px; fill:var(--ink-3); font-weight:500;
-    letter-spacing:.02em; }
-  .val{ font-family:var(--mono); font-size:11.5px; fill:var(--ink-2); font-weight:500; }
+  .tick{ font-family:var(--mono); font-size:10.5px; fill:var(--fg-3); }
+  .axis{ font-size:11px; fill:var(--fg-3); }
+  .val{ font-family:var(--mono); font-size:10.5px; fill:var(--fg-2); }
+  .anno{ font-family:var(--mono); font-size:10.5px; fill:var(--fg-2); }
 
-  /* tables */
+  /* ring */
+  .ring-wrap{ display:grid; place-items:center; position:relative; padding:4px 0; }
+  .ring-wrap .center{ position:absolute; text-align:center; }
+  .ring-wrap .center b{ display:block; font-size:1.7rem; font-weight:600; letter-spacing:-.03em; }
+  .ring-wrap .center span{ font-size:11.5px; color:var(--fg-3); }
+  .rows{ display:flex; flex-direction:column; gap:9px; font-size:12.5px; }
+  .rows div{ display:flex; align-items:center; gap:8px; color:var(--fg-2); }
+  .rows b{ margin-left:auto; color:var(--fg); font-weight:500; font-variant-numeric:tabular-nums;
+    font-family:var(--mono); font-size:12px; }
+
+  /* table */
   .scroll{ overflow-x:auto; }
-  table{ border-collapse:collapse; width:100%; font-size:.95rem;
-    font-variant-numeric:tabular-nums; }
-  th,td{ text-align:right; padding:11px 16px; white-space:nowrap;
-    border-bottom:1px solid var(--line); }
-  th:first-child,td:first-child{ text-align:left; }
-  thead th{ font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
-    color:var(--ink-3); font-weight:500; }
-  tbody td{ font-family:var(--mono); }
-  tbody td:first-child{ font-family:var(--sans); font-weight:500; }
+  table{ border-collapse:collapse; width:100%; font-size:12.5px; font-variant-numeric:tabular-nums; }
+  th,td{ text-align:right; padding:9px 12px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th:first-child,td:first-child{ text-align:left; padding-left:0; }
+  th:last-child,td:last-child{ padding-right:0; }
+  thead th{ font-weight:500; color:var(--fg-3); font-size:12px; }
+  tbody td{ font-family:var(--mono); font-size:12px; }
+  tbody td:first-child{ font-family:var(--sans); font-size:12.5px; color:var(--fg); }
   tbody tr:last-child td{ border-bottom:0; }
-  tbody tr:hover{ background:var(--inset); }
+  tbody tr:hover td{ background:var(--raised); }
   .neg{ color:var(--book); } .pos{ color:var(--kalshi); }
 
-  /* notes */
-  .notes{ display:grid; gap:var(--s3); }
-  .note{ display:grid; gap:6px; padding:var(--s4) var(--s5); border-radius:var(--r-sm);
-    background:var(--inset); border-left:2px solid var(--line-2);
-    font-size:1.02rem; color:var(--ink-2); max-width:74ch; }
-  .note strong{ color:var(--ink); font-weight:600; }
-  .note[data-tone="good"]{ border-left-color:var(--good); }
-  .note[data-tone="warn"]{ border-left-color:var(--warn); }
-  .chip{ display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:10.5px;
-    letter-spacing:.09em; text-transform:uppercase; padding:3px 8px; border-radius:999px;
-    border:1px solid var(--line); color:var(--ink-2); background:var(--panel); width:max-content; }
-  .chip[data-tone="good"]{ color:var(--good);
-    border-color:color-mix(in srgb,var(--good) 35%,transparent); }
-  .chip[data-tone="warn"]{ color:var(--warn);
-    border-color:color-mix(in srgb,var(--warn) 40%,transparent); }
-  .chip i{ width:6px; height:6px; border-radius:50%; background:currentColor; }
-  code,.m{ font-family:var(--mono); font-size:.9em; }
+  /* findings */
+  .finding{ padding:18px 20px; display:flex; flex-direction:column; gap:8px; }
+  .finding .tag{ font-family:var(--mono); font-size:10.5px; color:var(--fg-3); letter-spacing:.06em;
+    text-transform:uppercase; }
+  .finding h3{ font-size:14px; font-weight:600; }
+  .finding p{ color:var(--fg-2); font-size:13px; }
+  .finding .stat{ font-family:var(--mono); font-size:12px; color:var(--fg); margin-top:auto;
+    padding-top:8px; border-top:1px dashed var(--line); }
 
-  .meta{ display:flex; flex-wrap:wrap; gap:var(--s2) var(--s5); font-family:var(--mono);
-    font-size:11.5px; color:var(--ink-3); padding-top:var(--s3); border-top:1px solid var(--line); }
+  footer.foot{ color:var(--fg-3); font-size:12px; display:flex; flex-wrap:wrap; gap:6px 18px;
+    padding-top:8px; border-top:1px solid var(--line); }
 
-  #tip{ position:fixed; pointer-events:none; opacity:0; transition:opacity .1s ease;
-    background:var(--ink); color:var(--bg); font-family:var(--mono); font-size:12px;
-    padding:7px 9px; border-radius:var(--r-sm); z-index:60; line-height:1.5; white-space:pre;
-    box-shadow:0 8px 20px -6px rgb(0 0 0 / .35); }
+  #tip{ position:fixed; left:0; top:0; pointer-events:none; opacity:0; transition:opacity .1s; z-index:50;
+    background:var(--raised); color:var(--fg); border:1px solid var(--line-2);
+    font-family:var(--mono); font-size:11.5px; padding:8px 10px; border-radius:8px;
+    line-height:1.5; white-space:pre; box-shadow:0 8px 24px -8px rgb(0 0 0 / .7); }
   .hit{ cursor:crosshair; }
+  @media (prefers-reduced-motion:reduce){ *{ transition:none !important; } }
 }
 </style>
 
-<div class="bar"><div class="shell" style="display:flex;align-items:center;gap:16px;height:56px">
-  <span class="name">Closing Line Calibration</span>
-  <span class="chip" data-tone="good" id="bar-chip"><i></i><span id="bar-n"></span></span>
-  <nav>
-    <a href="#sample">Sample</a><a href="#calibration">Calibration</a>
-    <a href="#coverage">Coverage</a><a href="#cost">Cost</a>
-    <a href="#reading">Reading it</a><a href="#provenance">Provenance</a>
-  </nav>
-</div></div>
-
-<main class="shell">
-
-  <header class="head" style="max-width:70ch">
-    <span class="kicker">ECON 3895 &middot; working data</span>
-    <h1>Does an exchange price longshots the way a bookmaker does?</h1>
-    <p class="lede">Paired closing prices from Kalshi and a US sportsbook on the same
-    games, with realized outcomes. Built to test whether the favorite&ndash;longshot bias
-    documented in bookmaker markets survives when there is no bookmaker.</p>
-    <div class="meta" id="meta"></div>
-  </header>
-
-  <section id="sample">
-    <div class="head"><h2>The sample</h2></div>
-    <dl class="kpis" id="kpis"></dl>
-    <div class="notes" id="sample-note"></div>
-  </section>
-
-  <section id="calibration">
-    <div class="head">
-      <h2>Price against outcome</h2>
-      <p style="color:var(--ink-2)">Each point is a bucket of observations: what the venue
-      charged, against how often that side actually won. A perfectly calibrated price sits
-      on the diagonal. Favorite&ndash;longshot bias shows as points <em>below</em> the line
-      on the left and <em>above</em> it on the right.</p>
+<div class="app">
+  <aside>
+    <div class="brand">
+      <div class="logo"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 18 10 11l4 4 6-8"/></svg></div>
+      <div><b>Closing Line</b><small>ECON 3895</small></div>
+      <span class="ver" id="ver"></span>
     </div>
-    <figure class="panel" style="margin:0">
-      <header>
-        <h3>Realized win rate vs. price charged</h3>
-        <div class="legend">
-          <span><i class="sw" style="background:var(--kalshi)"></i>Kalshi</span>
-          <span><i class="sw" style="background:var(--book)"></i>Sportsbook</span>
-          <span><i class="sw" style="background:var(--line-2)"></i>calibrated</span>
+    <nav class="group" aria-label="Dashboard">
+      <span>Dashboard</span>
+      <a class="nav" href="#overview" data-sec="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Overview</a>
+      <a class="nav" href="#progress" data-sec="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg>Progress</a>
+      <a class="nav" href="#calibration" data-sec="calibration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Calibration</a>
+      <a class="nav" href="#coverage" data-sec="coverage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-3M11 16V8M15 16v-6M19 16V5"/></svg>Coverage</a>
+      <a class="nav" href="#cost" data-sec="cost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><path d="M18.1 10.4A6 6 0 1 1 10.3 18"/><path d="M7 6h1v4"/></svg>Cost</a>
+    </nav>
+    <nav class="group" aria-label="Paper">
+      <span>Paper</span>
+      <a class="nav" href="#findings" data-sec="findings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>Findings</a>
+      <a class="nav" href="#method" data-sec="method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Method</a>
+    </nav>
+    <div class="side-foot">
+      <span>Semester progress</span>
+      <b id="sem-label"></b>
+      <div class="bar-track"><i id="sem-bar"></i></div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <div class="crumb">Dashboard <span>/</span> <b id="crumb">Overview</b></div>
+      <nav class="mnav" id="mnav" aria-label="Sections"></nav>
+      <div class="hright">
+        <span class="badge"><span class="dot"></span><span id="upd"></span></span>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <section id="overview">
+        <div class="ph">
+          <h1>Does an exchange price longshots like a bookmaker?</h1>
+          <p>Paired closing prices from Kalshi and US sportsbooks on the same games,
+          each with its realized outcome. Built to test whether the favorite-longshot
+          bias survives when there is no bookmaker setting the line.</p>
         </div>
-      </header>
-      <div class="body"><div class="scroll"><svg id="calib" viewBox="0 0 780 460" role="img"
-        aria-label="Realized win rate against priced probability for both venues"></svg></div></div>
-      <footer id="calib-cap"></footer>
-    </figure>
-    <div class="panel">
-      <header><h3>Sportsbook buckets, de-vigged</h3></header>
-      <div class="scroll"><table id="bucket-tbl"></table></div>
-    </div>
-  </section>
+        <div class="bento c4" id="kpis"></div>
+      </section>
 
-  <section id="coverage">
-    <div class="head">
-      <h2>The effect lives where the NFL never goes</h2>
-      <p style="color:var(--ink-2)">Favorite&ndash;longshot bias is measured below roughly
-      10%. The NFL almost never prices a game that lopsided; college football does so every
-      Saturday, which is why it carries the sample.</p>
-    </div>
-    <figure class="panel" style="margin:0">
-      <header>
-        <h3>Observations by priced probability</h3>
-        <div class="legend">
-          <span><i class="sw" style="background:var(--ncaaf)"></i>NCAAF</span>
-          <span><i class="sw" style="background:var(--nfl)"></i>NFL</span>
+      <section id="progress">
+        <div class="sec-h"><h2>Progress</h2><p>How the sample, and the evidence, accumulated week by week</p></div>
+        <div class="bento c2">
+          <div class="card">
+            <div class="card-h">
+              <div><h3>Games collected per week</h3><p>Settled games with both venues priced</p></div>
+              <div class="legend">
+                <span><i class="sw" style="background:var(--ncaaf)"></i>NCAAF</span>
+                <span><i class="sw" style="background:var(--nfl)"></i>NFL</span>
+              </div>
+            </div>
+            <svg id="weekly" viewBox="0 0 560 250" role="img" aria-label="Settled games per week by league"></svg>
+          </div>
+          <div class="card">
+            <div class="card-h">
+              <div><h3>Longshot test as the sample grew</h3><p>Cumulative pooled z-score, teams priced under 20%</p></div>
+              <span class="badge up" id="z-badge"></span>
+            </div>
+            <svg id="zpath" viewBox="0 0 560 250" role="img" aria-label="Pooled longshot z-score by week"></svg>
+          </div>
         </div>
-      </header>
-      <div class="body"><div class="scroll"><svg id="hist" viewBox="0 0 780 320" role="img"
-        aria-label="Observation count per priced-probability decile, split by league"></svg></div></div>
-      <footer id="hist-cap"></footer>
-    </figure>
-    <div class="panel">
-      <header><h3>Longshot bands</h3></header>
-      <div class="scroll"><table id="tail-tbl"></table></div>
+      </section>
+
+      <section id="calibration">
+        <div class="sec-h"><h2>Calibration</h2><p>A calibrated price sits on the diagonal; the bias bends the curve below it on the left and above it on the right</p></div>
+        <div class="bento c3-1">
+          <div class="card">
+            <div class="card-h">
+              <div><h3>Realized win rate vs. price charged</h3><p id="calib-sub"></p></div>
+              <div class="seg" role="group" aria-label="Venue">
+                <button data-v="both" aria-pressed="true">Both</button>
+                <button data-v="kalshi" aria-pressed="false">Kalshi</button>
+                <button data-v="book" aria-pressed="false">Sportsbook</button>
+              </div>
+            </div>
+            <svg id="calib" viewBox="0 0 640 400" role="img" aria-label="Realized win rate against priced probability"></svg>
+            <div class="legend">
+              <span><i class="sw" style="background:var(--kalshi)"></i>Kalshi</span>
+              <span><i class="sw" style="background:var(--book)"></i>Sportsbook (de-vigged)</span>
+              <span><i class="sw" style="background:var(--line-2)"></i>Perfect calibration</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-h"><div><h3>Sportsbook buckets</h3><p>De-vigged closing price</p></div></div>
+            <div class="scroll"><table id="bucket-tbl"></table></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="coverage">
+        <div class="sec-h"><h2>Coverage</h2><p>Where the identifying observations come from</p></div>
+        <div class="bento c3-1">
+          <div class="card">
+            <div class="card-h">
+              <div><h3>Observations by priced probability</h3><p>The bias is measured in the left two columns</p></div>
+              <div class="legend">
+                <span><i class="sw" style="background:var(--ncaaf)"></i>NCAAF</span>
+                <span><i class="sw" style="background:var(--nfl)"></i>NFL</span>
+              </div>
+            </div>
+            <svg id="hist" viewBox="0 0 640 280" role="img" aria-label="Observations per priced-probability decile by league"></svg>
+          </div>
+          <div class="card">
+            <div class="card-h"><div><h3>Closing-line coverage</h3><p>Settled rows priced on both venues</p></div></div>
+            <div class="ring-wrap" id="ring"></div>
+            <div class="rows" id="ring-rows"></div>
+          </div>
+        </div>
+        <div class="bento" style="grid-template-columns:1fr">
+          <div class="card">
+            <div class="card-h"><div><h3>Longshot bands</h3><p>Expected vs. observed wins at the sportsbook price</p></div></div>
+            <div class="scroll"><table id="tail-tbl"></table></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cost">
+        <div class="sec-h"><h2>Cost</h2><p>Pure price data, so this result does not depend on outcomes</p></div>
+        <div class="bento c3-1">
+          <div class="card">
+            <div class="card-h"><div><h3>Round-trip cost to price both sides of a game</h3><p id="cost-sub"></p></div></div>
+            <svg id="cost-c" viewBox="0 0 640 118" role="img" aria-label="Exchange margin compared with bookmaker overround"></svg>
+          </div>
+          <div class="card kpi">
+            <span class="label">Exchange discount</span>
+            <span class="big" id="cost-ratio"></span>
+            <span class="sub" id="cost-spread"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="findings">
+        <div class="sec-h"><h2>Findings</h2><p>What can and cannot be claimed at this sample size</p></div>
+        <div class="bento c2" id="find"></div>
+      </section>
+
+      <section id="method">
+        <div class="sec-h"><h2>Method</h2><p>Every price is captured to an append-only archive and normalized afterwards</p></div>
+        <div class="bento c4" id="prov"></div>
+        <div class="bento c2" id="method-notes"></div>
+        <footer class="foot" id="foot"></footer>
+      </section>
+
     </div>
-  </section>
-
-  <section id="cost">
-    <div class="head">
-      <h2>What each venue charges to price a game</h2>
-      <p style="color:var(--ink-2)">This result does not depend on outcomes at all. It is
-      pure price data, so it is already solid at this sample size.</p>
-    </div>
-    <figure class="panel" style="margin:0">
-      <header><h3>Round-trip cost, both sides of one game</h3></header>
-      <div class="body"><div class="scroll"><svg id="cost-c" viewBox="0 0 780 168" role="img"
-        aria-label="Exchange margin compared with bookmaker overround"></svg></div></div>
-      <footer id="cost-cap"></footer>
-    </figure>
-  </section>
-
-  <section id="reading">
-    <div class="head"><h2>What can and cannot be claimed</h2></div>
-    <div class="notes" id="findings"></div>
-  </section>
-
-  <section id="provenance">
-    <div class="head">
-      <h2>How the data was collected</h2>
-      <p style="color:var(--ink-2)">Every price is captured live to an append-only archive
-      and normalized afterwards, so any matching or pricing decision can be re-run over the
-      original bytes rather than re-collected. One closing rule, applied identically to both
-      venues: the last quote at or before kickoff minus five minutes.</p>
-    </div>
-    <dl class="kpis" id="prov"></dl>
-    <div class="notes" id="quality"></div>
-  </section>
-
-</main>
+  </main>
+</div>
 <div id="tip" role="status"></div>
 
 <script>
 const D = JSON.parse(document.getElementById('report-data').textContent);
 const fmt = n => n.toLocaleString('en-US');
 const pct = (x, d = 1) => (x * 100).toFixed(d) + '%';
-const cs  = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-const NS  = 'http://www.w3.org/2000/svg';
-const el  = (n, a = {}) => { const e = document.createElementNS(NS, n);
-  for (const k in a) e.setAttribute(k, a[k]); return e; };
+const cs = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS = 'http://www.w3.org/2000/svg';
+const el = (n, a = {}, txt) => { const e = document.createElementNS(NS, n);
+  for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; return e; };
+const mmdd = s => new Date(s + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+const band = d => `${pct(d.lo, 0)} to ${pct(Math.min(d.hi, 1), 0)}`;
 
+/* tooltip */
 const tip = document.getElementById('tip');
 const bindTip = (node, text) => {
   node.classList.add('hit');
-  const show = ev => {
-    tip.textContent = text; tip.style.opacity = 1;
-    const x = ev.touches ? ev.touches[0].clientX : ev.clientX;
-    const y = ev.touches ? ev.touches[0].clientY : ev.clientY;
-    tip.style.left = Math.min(x + 14, innerWidth - tip.offsetWidth - 10) + 'px';
-    tip.style.top  = Math.max(y - tip.offsetHeight - 12, 8) + 'px';
-  };
-  node.addEventListener('mouseenter', show);
-  node.addEventListener('mousemove', show);
+  const show = ev => { tip.textContent = typeof text === 'function' ? text() : text; tip.style.opacity = 1;
+    tip.style.left = Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 10) + 'px';
+    tip.style.top = Math.max(ev.clientY - tip.offsetHeight - 12, 8) + 'px'; };
+  node.addEventListener('mouseenter', show); node.addEventListener('mousemove', show);
   node.addEventListener('mouseleave', () => tip.style.opacity = 0);
 };
 
-/* header */
-document.getElementById('bar-n').textContent = `${fmt(D.n_games)} games`;
-document.getElementById('meta').innerHTML = [
-  `generated ${D.generated}`,
-  `games ${D.collection.first} – ${D.collection.last}`,
-  `closing rule T−5 min`,
-  `${D.assertions[0]}/${D.assertions[1]} build assertions pass`
-].map(s => `<span>${s}</span>`).join('');
+/* ---------- navigation ----------
+   Streamlit serves this page inside a srcdoc iframe, where plain #fragment
+   links do nothing useful. Scroll explicitly instead. */
+const SECS = [['overview','Overview'],['progress','Progress'],['calibration','Calibration'],
+  ['coverage','Coverage'],['cost','Cost'],['findings','Findings'],['method','Method']];
+document.getElementById('mnav').innerHTML =
+  SECS.map(([id, n]) => `<a href="#${id}" data-sec="${id}">${n}</a>`).join('');
+const go = id => {
+  const t = document.getElementById(id); if (!t) return;
+  const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 68, behavior: smooth ? 'smooth' : 'auto' });
+};
+document.querySelectorAll('a[data-sec]').forEach(a =>
+  a.addEventListener('click', e => { e.preventDefault(); go(a.dataset.sec); }));
+const setActive = id => {
+  document.querySelectorAll('a[data-sec]').forEach(a =>
+    a.setAttribute('aria-current', a.dataset.sec === id ? 'true' : 'false'));
+  document.getElementById('crumb').textContent = SECS.find(s => s[0] === id)[1];
+};
+const watch = () => {
+  let cur = SECS[0][0];
+  for (const [id] of SECS) { const t = document.getElementById(id);
+    if (t && t.getBoundingClientRect().top < 140) cur = id; }
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = SECS[SECS.length - 1][0];
+  setActive(cur);
+};
+addEventListener('scroll', watch, { passive: true });
 
-/* KPIs */
-const kpi = (k, v, s, accent) =>
-  `<div class="kpi"${accent ? ' data-accent' : ''}><dt>${k}</dt><dd>${v}</dd>
-   <span class="sub">${s}</span></div>`;
-document.getElementById('kpis').innerHTML = [
-  kpi('paired observations', fmt(D.n_obs), `${fmt(D.n_games)} games, two sides each`, true),
-  kpi('college football', fmt(D.by_league.ncaaf.games), `${D.span.ncaaf.lo} → ${D.span.ncaaf.hi}`),
-  kpi('pro football', fmt(D.by_league.nfl.games), `${D.span.nfl.lo} → ${D.span.nfl.hi}`),
-  kpi('longshot tail', fmt(D.tail['0.1'].n), 'priced under 10%'),
-  kpi('capture lag', `${D.lag.kalshi}′`, `Kalshi · book ${D.lag.book}′ behind cutoff`)
-].join('');
-
-document.getElementById('sample-note').innerHTML = `
-  <div class="note" data-tone="good">
-    <span class="chip" data-tone="good"><i></i>both venues priced</span>
-    <span>Every observation carries a Kalshi price, a sportsbook price and a settled
-    outcome. Kalshi closes are reconstructed from per-minute bid/ask bars, which is why the
-    median sits <span class="m">${D.lag.kalshi}</span> minutes behind the cutoff rather
-    than wherever a poll happened to land.</span>
-  </div>`;
-
-/* calibration */
+/* ---------- header ---------- */
+const genDay = D.generated.slice(0, 10);
+document.getElementById('upd').textContent = `Updated ${mmdd(genDay)}`;
+document.getElementById('ver').textContent = `n=${D.n_games}`;
 (() => {
-  const svg = document.getElementById('calib'), W = 780, H = 460,
-        m = { t: 18, r: 24, b: 50, l: 56 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const start = new Date('2026-08-17'), end = new Date('2026-12-11'), now = new Date(genDay);
+  const f = Math.max(0, Math.min(1, (now - start) / (end - start)));
+  document.getElementById('sem-label').textContent = `${Math.round(f * 100)}% through the term`;
+  document.getElementById('sem-bar').style.width = (f * 100) + '%';
+})();
+
+/* ---------- sparkline ---------- */
+let gid = 0;
+const spark = (vals, color) => {
+  const W = 96, H = 36, p = 3, lo = Math.min(...vals), hi = Math.max(...vals), id = 'sg' + (gid++);
+  const X = i => p + i * (W - 2 * p) / Math.max(vals.length - 1, 1);
+  const Y = v => H - p - (v - lo) / ((hi - lo) || 1) * (H - 2 * p);
+  const line = vals.map((v, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join('');
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" aria-hidden="true">
+    <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="${color}" stop-opacity=".3"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
+    <path d="${line}L${X(vals.length - 1)},${H}L${X(0)},${H}Z" fill="url(#${id})"/>
+    <path d="${line}" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="${X(vals.length - 1)}" cy="${Y(vals[vals.length - 1])}" r="2.6" fill="${color}"/></svg>`;
+};
+const icon = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const UP = icon('<path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/>');
+const CHECK = icon('<path d="M20 6 9 17l-5-5"/>');
+
+/* ---------- KPIs ---------- */
+(() => {
+  const t = D.tail['0.2'], fg = cs('--fg'), ratio = (D.cost.book / D.cost.kalshi).toFixed(1);
+  const cards = [
+    { label: 'Settled games', ic: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+      big: fmt(D.n_games), badge: `<span class="badge up">${UP}+${D.games_last7} this week</span>`,
+      sub: `${fmt(D.by_league.ncaaf.games)} NCAAF, ${fmt(D.by_league.nfl.games)} NFL`,
+      sp: spark(D.weekly.map(w => w.cum), fg) },
+    { label: 'Longshot test', ic: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>',
+      big: `z = ${t.z}`, badge: `<span class="badge ${t.p < .05 ? 'up' : ''}">${t.p < .05 ? CHECK : ''}p = ${t.p}</span>`,
+      sub: `${t.observed} wins vs. ${t.expected} expected under 20%`,
+      sp: spark(D.zpath.map(z => -z.z), fg) },
+    { label: 'Kalshi vs. book gap', ic: '<path d="M8 3 4 7l4 4M4 7h16M16 21l4-4-4-4M20 17H4"/>',
+      big: `${(Math.abs(D.edge.mean) * 100).toFixed(2)} pts`, badge: `<span class="badge">p = ${D.edge.p}</span>`,
+      sub: `Brier ${D.brier.kalshi.toFixed(4)} vs. ${D.brier.book.toFixed(4)}`, sp: '' },
+    { label: 'Round-trip cost', ic: '<circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 2 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5M12 6v12"/>',
+      big: pct(D.cost.kalshi, 1), badge: `<span class="badge up">${ratio}x cheaper</span>`,
+      sub: `Exchange vs. ${pct(D.cost.book, 1)} sportsbook overround`, sp: '' },
+  ];
+  document.getElementById('kpis').innerHTML = cards.map(c => `
+    <div class="card kpi">
+      <div class="card-h"><span class="label">${icon(c.ic)}${c.label}</span>${c.badge}</div>
+      <div class="kpi-row"><span class="big">${c.big}</span>${c.sp}</div>
+      <span class="sub">${c.sub}</span>
+    </div>`).join('');
+})();
+
+/* ---------- stacked bars (weekly + histogram share this) ---------- */
+const stacked = (svg, W, H, rows, label, tipText, m) => {
+  const iw = W - m.l - m.r, ih = H - m.t - m.b, n = rows.length;
+  const max = Math.max(...rows.map(r => r.ncaaf + r.nfl)) * 1.12, bw = iw / n, pad = Math.min(14, bw * .28);
+  for (let i = 0; i <= 4; i++) { const y = m.t + ih - i / 4 * ih;
+    svg.appendChild(el('line', { x1: m.l, y1: y, x2: W - m.r, y2: y, stroke: cs('--line'), 'stroke-dasharray': i ? '3 4' : '' }));
+    svg.appendChild(el('text', { x: m.l - 8, y: y + 3.5, 'text-anchor': 'end', class: 'tick' }, Math.round(i / 4 * max))); }
+  rows.forEach((r, i) => {
+    const x = m.l + i * bw + pad / 2, w = bw - pad; let y = m.t + ih;
+    [['nfl', '--nfl'], ['ncaaf', '--ncaaf']].forEach(([k, tok]) => {
+      if (!r[k]) return; const h = r[k] / max * ih; y -= h;
+      svg.appendChild(el('rect', { x, y, width: w, height: Math.max(h - 2, 1), rx: 4, fill: cs(tok) })); y -= 2; });
+    svg.appendChild(el('text', { x: x + w / 2, y: y - 5, 'text-anchor': 'middle', class: 'val' }, r.ncaaf + r.nfl));
+    svg.appendChild(el('text', { x: x + w / 2, y: H - 10, 'text-anchor': 'middle', class: 'tick' }, label(r, i)));
+    const hit = el('rect', { x: m.l + i * bw, y: m.t, width: bw, height: ih, fill: 'transparent' });
+    bindTip(hit, tipText(r)); svg.appendChild(hit);
+  });
+};
+stacked(document.getElementById('weekly'), 560, 250, D.weekly,
+  (w, i) => (i % 2 === 0 || i === D.weekly.length - 1) ? mmdd(w.week) : '',
+  w => `Week of ${mmdd(w.week)}\nNCAAF      ${w.ncaaf}\nNFL        ${w.nfl}\nlongshots  ${w.tail}\nrunning    ${w.cum}`,
+  { t: 14, r: 6, b: 30, l: 34 });
+
+/* ---------- z path ---------- */
+(() => {
+  const svg = document.getElementById('zpath'), W = 560, H = 250, m = { t: 14, r: 12, b: 30, l: 34 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b, z = D.zpath, n = z.length;
+  const lo = Math.min(-3, ...z.map(p => p.z)), hi = 0.5;
+  const X = i => m.l + i * iw / (n - 1), Y = v => m.t + (hi - v) / (hi - lo) * ih;
+  for (let v = 0; v >= Math.ceil(lo); v--) {
+    svg.appendChild(el('line', { x1: m.l, y1: Y(v), x2: W - m.r, y2: Y(v), stroke: cs('--line'), 'stroke-dasharray': v ? '3 4' : '' }));
+    svg.appendChild(el('text', { x: m.l - 8, y: Y(v) + 3.5, 'text-anchor': 'end', class: 'tick' }, v)); }
+  svg.appendChild(el('rect', { x: m.l, y: Y(-1.96), width: iw, height: Y(lo) - Y(-1.96), fill: cs('--good'), 'fill-opacity': .07 }));
+  svg.appendChild(el('line', { x1: m.l, y1: Y(-1.96), x2: W - m.r, y2: Y(-1.96), stroke: cs('--good'), 'stroke-opacity': .7, 'stroke-dasharray': '5 4' }));
+  svg.appendChild(el('text', { x: W - m.r - 4, y: Y(-1.96) + 14, 'text-anchor': 'end', class: 'anno', fill: cs('--good') }, 'significant at 5%'));
+  const fg = cs('--fg'), line = z.map((p, i) => `${i ? 'L' : 'M'}${X(i)},${Y(p.z)}`).join('');
+  const defs = el('defs'); defs.innerHTML = `<linearGradient id="zg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="${fg}" stop-opacity="0"/><stop offset="1" stop-color="${fg}" stop-opacity=".14"/></linearGradient>`;
+  svg.appendChild(defs);
+  svg.appendChild(el('path', { d: `${line}L${X(n - 1)},${Y(0)}L${X(0)},${Y(0)}Z`, fill: 'url(#zg)' }));
+  svg.appendChild(el('path', { d: line, fill: 'none', stroke: fg, 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+  z.forEach((p, i) => {
+    const last = i === n - 1;
+    svg.appendChild(el('circle', { cx: X(i), cy: Y(p.z), r: last ? 4.5 : 3, fill: last ? fg : cs('--card'), stroke: fg, 'stroke-width': 1.6 }));
+    if (last) svg.appendChild(el('text', { x: X(i) - 8, y: Y(p.z) - 10, 'text-anchor': 'end', class: 'val', fill: fg }, `z = ${p.z}`));
+    const hit = el('rect', { x: X(i) - iw / (2 * (n - 1)), y: m.t, width: iw / (n - 1), height: ih, fill: 'transparent' });
+    bindTip(hit, `Through week of ${mmdd(p.week)}\nz          ${p.z}\nlongshots  ${p.n}`); svg.appendChild(hit);
+    if (i % 2 === 0 || last) svg.appendChild(el('text', { x: X(i), y: H - 10, 'text-anchor': 'middle', class: 'tick' }, mmdd(p.week)));
+  });
+  const t = D.tail['0.2'];
+  document.getElementById('z-badge').innerHTML = `${t.p < .05 ? CHECK : ''}p = ${t.p}`;
+})();
+
+/* ---------- calibration ---------- */
+const drawCalib = mode => {
+  const svg = document.getElementById('calib'); svg.innerHTML = '';
+  const W = 640, H = 400, m = { t: 12, r: 14, b: 40, l: 46 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
   const X = v => m.l + v * iw, Y = v => m.t + (1 - v) * ih;
-  const g = el('g'); svg.appendChild(g);
-
-  for (let i = 0; i <= 10; i++) {
-    const v = i / 10;
-    g.appendChild(el('line', { x1: X(v), y1: m.t, x2: X(v), y2: m.t + ih,
-      stroke: cs('--line'), 'stroke-width': 1 }));
-    g.appendChild(el('line', { x1: m.l, y1: Y(v), x2: m.l + iw, y2: Y(v),
-      stroke: cs('--line'), 'stroke-width': 1 }));
-    if (i % 2 === 0) {
-      let t = el('text', { x: X(v), y: m.t + ih + 17, 'text-anchor': 'middle', class: 'tick' });
-      t.textContent = (v * 100) + '%'; g.appendChild(t);
-      let u = el('text', { x: m.l - 10, y: Y(v) + 3.5, 'text-anchor': 'end', class: 'tick' });
-      u.textContent = (v * 100) + '%'; g.appendChild(u);
-    }
-  }
-  g.appendChild(el('line', { x1: X(0), y1: Y(0), x2: X(1), y2: Y(1),
-    stroke: cs('--line-2'), 'stroke-width': 1.5, 'stroke-dasharray': '4 5' }));
-
-  let ax = el('text', { x: m.l + iw / 2, y: H - 12, 'text-anchor': 'middle', class: 'axis' });
-  ax.textContent = 'PRICE CHARGED'; g.appendChild(ax);
-  let ay = el('text', { x: 15, y: m.t + ih / 2, 'text-anchor': 'middle', class: 'axis',
-    transform: `rotate(-90 15 ${m.t + ih / 2})` });
-  ay.textContent = 'REALIZED WIN RATE'; g.appendChild(ay);
-
-  [['buckets_book', '--book', 'Sportsbook'], ['buckets_kalshi', '--kalshi', 'Kalshi']]
-  .forEach(([key, tok, name]) => {
+  for (let i = 0; i <= 10; i += 2) { const v = i / 10;
+    svg.appendChild(el('line', { x1: X(v), y1: m.t, x2: X(v), y2: m.t + ih, stroke: cs('--line'), 'stroke-dasharray': '3 4' }));
+    svg.appendChild(el('line', { x1: m.l, y1: Y(v), x2: m.l + iw, y2: Y(v), stroke: cs('--line'), 'stroke-dasharray': '3 4' }));
+    svg.appendChild(el('text', { x: X(v), y: m.t + ih + 18, 'text-anchor': 'middle', class: 'tick' }, i * 10 + '%'));
+    svg.appendChild(el('text', { x: m.l - 10, y: Y(v) + 3.5, 'text-anchor': 'end', class: 'tick' }, i * 10 + '%')); }
+  svg.appendChild(el('line', { x1: X(0), y1: Y(0), x2: X(1), y2: Y(1), stroke: cs('--line-2'), 'stroke-width': 1.5, 'stroke-dasharray': '5 5' }));
+  svg.appendChild(el('text', { x: m.l + iw / 2, y: H - 6, 'text-anchor': 'middle', class: 'axis' }, 'Price charged'));
+  svg.appendChild(el('text', { x: 12, y: m.t + ih / 2, 'text-anchor': 'middle', class: 'axis', transform: `rotate(-90 12 ${m.t + ih / 2})` }, 'Realized win rate'));
+  [['buckets_book', '--book', 'Sportsbook', 'book'], ['buckets_kalshi', '--kalshi', 'Kalshi', 'kalshi']].forEach(([key, tok, name, v]) => {
+    if (mode !== 'both' && mode !== v) return;
     const b = D[key], col = cs(tok);
-    g.appendChild(el('path', { d: b.map((d, i) => `${i ? 'L' : 'M'}${X(d.priced)},${Y(d.realized)}`).join(' '),
-      fill: 'none', stroke: col, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-opacity': .5 }));
+    svg.appendChild(el('path', { d: b.map((d, i) => `${i ? 'L' : 'M'}${X(d.priced)},${Y(d.realized)}`).join(''),
+      fill: 'none', stroke: col, 'stroke-width': 2, 'stroke-opacity': .55, 'stroke-linejoin': 'round' }));
     b.forEach(d => {
-      const r = Math.max(4.5, Math.min(12, Math.sqrt(d.n) * 1.4));
-      g.appendChild(el('circle', { cx: X(d.priced), cy: Y(d.realized), r: r + 2, fill: cs('--panel') }));
-      const c = el('circle', { cx: X(d.priced), cy: Y(d.realized), r, fill: col,
-        'fill-opacity': .88, stroke: cs('--panel'), 'stroke-width': 2 });
-      bindTip(c, `${name}  ${pct(d.lo,0)}–${pct(d.hi>1?1:d.hi,0)}\nn        ${d.n}\npriced   ${pct(d.priced)}\nrealized ${pct(d.realized)}\ngap      ${d.realized-d.priced>=0?'+':''}${pct(d.realized-d.priced)}`);
-      g.appendChild(c);
-    });
+      const r = Math.max(4.5, Math.min(11, Math.sqrt(d.n) * 1.2)), gap = d.realized - d.priced;
+      svg.appendChild(el('circle', { cx: X(d.priced), cy: Y(d.realized), r: r + 2, fill: cs('--card') }));
+      const c = el('circle', { cx: X(d.priced), cy: Y(d.realized), r, fill: col, 'fill-opacity': .9 });
+      bindTip(c, `${name}  ${band(d)}\nn         ${d.n}\npriced    ${pct(d.priced)}\nrealized  ${pct(d.realized)}\ngap       ${gap >= 0 ? '+' : ''}${pct(gap)}`);
+      svg.appendChild(c); });
   });
-  document.getElementById('calib-cap').innerHTML =
-    `Point area is proportional to bucket size. Both venues trace the same shape: below the
-     diagonal among longshots, above it among favourites. Brier score, lower being better
-     calibrated, is <span class="m">${D.brier.kalshi}</span> for Kalshi against
-     <span class="m">${D.brier.book}</span> for the book.`;
+};
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  drawCalib(b.dataset.v);
+}));
+drawCalib('both');
+document.getElementById('calib-sub').textContent =
+  `Point size scales with bucket size. Brier ${D.brier.kalshi.toFixed(4)} Kalshi, ${D.brier.book.toFixed(4)} sportsbook`;
+
+document.getElementById('bucket-tbl').innerHTML =
+  `<thead><tr><th>Band</th><th>n</th><th>Priced</th><th>Realized</th><th>Gap</th></tr></thead><tbody>${
+  D.buckets_book.map(d => { const g = d.realized - d.priced;
+    return `<tr><td>${band(d)}</td><td>${d.n}</td><td>${pct(d.priced)}</td>
+      <td>${pct(d.realized)}</td><td class="${g < 0 ? 'neg' : 'pos'}">${g >= 0 ? '+' : ''}${pct(g)}</td></tr>`; }).join('')}</tbody>`;
+
+/* ---------- histogram ---------- */
+(() => {
+  const svg = document.getElementById('hist'), W = 640, H = 280, m = { t: 22, r: 6, b: 30, l: 36 };
+  const bw = (W - m.l - m.r) / 10;
+  svg.appendChild(el('rect', { x: m.l, y: m.t - 8, width: 2 * bw, height: H - m.t - m.b + 8, fill: cs('--fg'), 'fill-opacity': .035, rx: 6 }));
+  svg.appendChild(el('text', { x: m.l + bw, y: m.t + 4, 'text-anchor': 'middle', class: 'anno' }, 'the tail'));
+  stacked(svg, W, H, D.hist, d => (d.lo * 100).toFixed(0) + '%',
+    d => `${pct(d.lo, 0)} to ${pct(d.lo + .1, 0)}\nNCAAF  ${d.ncaaf}\nNFL    ${d.nfl}`, m);
 })();
 
-/* bucket table */
+/* ring */
 (() => {
-  document.getElementById('bucket-tbl').innerHTML =
-    `<thead><tr><th>band</th><th>n</th><th>priced</th><th>realized</th><th>gap</th></tr></thead>
-     <tbody>${D.buckets_book.map(d => {
-       const gap = d.realized - d.priced;
-       return `<tr><td>${pct(d.lo,0)} – ${pct(d.hi>1?1:d.hi,0)}</td><td>${d.n}</td>
-         <td>${pct(d.priced)}</td><td>${pct(d.realized)}</td>
-         <td class="${gap<0?'neg':'pos'}">${gap>=0?'+':''}${pct(gap)}</td></tr>`;
-     }).join('')}</tbody>`;
+  const c = D.coverage, f = c.both_priced / c.settled_rows, R = 64, C = 2 * Math.PI * R;
+  document.getElementById('ring').innerHTML = `
+    <svg viewBox="0 0 160 160" width="160" height="160" aria-hidden="true">
+      <circle cx="80" cy="80" r="${R}" fill="none" stroke="${cs('--raised')}" stroke-width="12"/>
+      <circle cx="80" cy="80" r="${R}" fill="none" stroke="${cs('--fg')}" stroke-width="12" stroke-linecap="round"
+        stroke-dasharray="${C * f} ${C}" transform="rotate(-90 80 80)"/></svg>
+    <div class="center"><b>${Math.round(f * 100)}%</b><span>both venues</span></div>`;
+  document.getElementById('ring-rows').innerHTML = `
+    <div><i class="sw" style="background:var(--fg)"></i>Priced on both venues<b>${fmt(c.both_priced)}</b></div>
+    <div><i class="sw" style="background:var(--line-2)"></i>Book side missing<b>${fmt(c.settled_rows - c.both_priced)}</b></div>
+    <div><i class="sw" style="background:var(--warn)"></i>Lines pulled by books<b>${D.excluded_pulled} games</b></div>`;
 })();
 
-/* histogram */
-(() => {
-  const svg = document.getElementById('hist'), W = 780, H = 320,
-        m = { t: 20, r: 18, b: 48, l: 50 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
-  const max = Math.max(...D.hist.map(d => d.ncaaf + d.nfl)) || 1;
-  const bw = iw / 10, pad = 10;
-  const g = el('g'); svg.appendChild(g);
-  for (let i = 0; i <= 4; i++) {
-    const v = i / 4, y = m.t + ih - v * ih;
-    g.appendChild(el('line', { x1: m.l, y1: y, x2: m.l + iw, y2: y,
-      stroke: cs('--line'), 'stroke-width': 1 }));
-    let t = el('text', { x: m.l - 10, y: y + 3.5, 'text-anchor': 'end', class: 'tick' });
-    t.textContent = Math.round(v * max); g.appendChild(t);
-  }
-  D.hist.forEach((d, i) => {
-    const x = m.l + i * bw + pad / 2, w = bw - pad;
-    let y = m.t + ih;
-    [['nfl', '--nfl', 'NFL'], ['ncaaf', '--ncaaf', 'NCAAF']].forEach(([k, tok, nm]) => {
-      const v = d[k]; if (!v) return;
-      const h = (v / max) * ih; y -= h;
-      const r = el('rect', { x, y, width: w, height: Math.max(h - 2, 1), rx: 3, fill: cs(tok) });
-      bindTip(r, `${nm}\n${pct(d.lo,0)}–${pct(d.lo+0.1,0)}\n${v} observations`);
-      g.appendChild(r); y -= 2;
-    });
-    const tot = d.ncaaf + d.nfl;
-    if (tot) { let l = el('text', { x: x + w/2, y: y - 6, 'text-anchor': 'middle', class: 'val' });
-      l.textContent = tot; g.appendChild(l); }
-    let xt = el('text', { x: x + w/2, y: m.t + ih + 17, 'text-anchor': 'middle', class: 'tick' });
-    xt.textContent = (d.lo * 100).toFixed(0); g.appendChild(xt);
-  });
-  g.appendChild(el('line', { x1: m.l, y1: m.t + ih, x2: m.l + iw, y2: m.t + ih,
-    stroke: cs('--line-2'), 'stroke-width': 1 }));
-  let ax = el('text', { x: m.l + iw/2, y: H - 12, 'text-anchor': 'middle', class: 'axis' });
-  ax.textContent = 'PRICED PROBABILITY DECILE (%)'; g.appendChild(ax);
-  document.getElementById('hist-cap').innerHTML =
-    `The two leftmost columns are the ones that matter, and they are almost entirely college
-     football: <strong>${D.tail['0.1'].ncaaf}</strong> of the
-     <strong>${D.tail['0.1'].n}</strong> observations priced under 10% are NCAAF,
-     <strong>${D.tail['0.1'].nfl}</strong> are NFL.`;
-})();
-
-/* tail table */
-(() => {
-  document.getElementById('tail-tbl').innerHTML =
-    `<thead><tr><th>band</th><th>n</th><th>ncaaf</th><th>nfl</th><th>expected</th>
-      <th>observed</th><th>z</th><th>p</th></tr></thead><tbody>${
-      [['0.2','under 20%'],['0.1','under 10%'],['0.05','under 5%']].map(([k, lab]) => {
-        const d = D.tail[k];
-        return `<tr><td>${lab}</td><td>${d.n}</td><td>${d.ncaaf}</td><td>${d.nfl}</td>
-          <td>${d.expected}</td><td>${d.observed}</td><td>${d.z}</td><td>${d.p}</td></tr>`;
-      }).join('')}</tbody>`;
-})();
+document.getElementById('tail-tbl').innerHTML =
+  `<thead><tr><th>Band</th><th>Observations</th><th>NCAAF</th><th>NFL</th><th>Expected wins</th><th>Observed</th><th>z</th><th>p</th></tr></thead><tbody>${
+  [['0.2', 'Priced under 20%'], ['0.1', 'Priced under 10%'], ['0.05', 'Priced under 5%']].map(([k, lab]) => { const d = D.tail[k];
+    return `<tr><td>${lab}</td><td>${d.n}</td><td>${d.ncaaf}</td><td>${d.nfl}</td><td>${d.expected}</td><td>${d.observed}</td><td>${d.z}</td><td>${d.p}</td></tr>`; }).join('')}</tbody>`;
 
 /* cost */
 (() => {
-  const svg = document.getElementById('cost-c'), W = 780, H = 168,
-        m = { t: 18, r: 108, b: 34, l: 168 }, iw = W - m.l - m.r;
-  const data = [['Kalshi', D.cost.kalshi, '--kalshi'], ['Sportsbook', D.cost.book, '--book']];
-  const max = Math.max(...data.map(d => d[1])) * 1.16;
-  const g = el('g'); svg.appendChild(g);
-  data.forEach((d, i) => {
-    const y = m.t + i * 54, h = 32, w = (d[1] / max) * iw;
-    let lb = el('text', { x: m.l - 14, y: y + h/2 + 4, 'text-anchor': 'end', class: 'axis' });
-    lb.textContent = d[0].toUpperCase(); g.appendChild(lb);
-    g.appendChild(el('rect', { x: m.l, y, width: iw, height: h, rx: 4,
-      fill: cs('--inset') }));
-    const r = el('rect', { x: m.l, y, width: Math.max(w, 3), height: h, rx: 4, fill: cs(d[2]) });
-    bindTip(r, `${d[0]}\n${pct(d[1], 2)} of a full game`);
-    g.appendChild(r);
-    let vt = el('text', { x: m.l + Math.max(w,3) + 12, y: y + h/2 + 5, class: 'val',
-      fill: cs('--ink') });
-    vt.textContent = pct(d[1], 2); g.appendChild(vt);
-  });
-  let ax = el('text', { x: m.l, y: H - 10, class: 'axis' });
-  ax.textContent = 'SHARE OF THE $1 PAYOUT'; g.appendChild(ax);
-  document.getElementById('cost-cap').innerHTML =
-    `Median across ${fmt(D.n_games)} games. The bookmaker's margin is
-     <strong>${(D.cost.book / D.cost.kalshi).toFixed(1)}×</strong> the exchange's. Kalshi's
-     median bid–ask spread is <span class="m">${(D.cost.spread*100).toFixed(1)}¢</span>.`;
+  const svg = document.getElementById('cost-c'), W = 640, m = { t: 6, r: 70, l: 100 }, iw = W - m.l - m.r;
+  const data = [['Kalshi', D.cost.kalshi, '--kalshi'], ['Sportsbook', D.cost.book, '--book']], max = D.cost.book * 1.08;
+  data.forEach((d, i) => { const y = m.t + i * 58, h = 44, w = d[1] / max * iw;
+    svg.appendChild(el('text', { x: m.l - 14, y: y + h / 2 + 4, 'text-anchor': 'end', class: 'axis', fill: cs('--fg-2') }, d[0]));
+    svg.appendChild(el('rect', { x: m.l, y, width: iw, height: h, rx: 7, fill: cs('--raised') }));
+    const r = el('rect', { x: m.l, y, width: Math.max(w, 4), height: h, rx: 7, fill: cs(d[2]) });
+    bindTip(r, `${d[0]}\n${pct(d[1], 2)} of a $1 payout`); svg.appendChild(r);
+    svg.appendChild(el('text', { x: m.l + w + 10, y: y + h / 2 + 4, class: 'val', fill: cs('--fg') }, pct(d[1], 1))); });
+  document.getElementById('cost-sub').textContent = `Median across ${fmt(D.n_games)} games, as a share of the $1 payout`;
+  document.getElementById('cost-ratio').textContent = `${(D.cost.book / D.cost.kalshi).toFixed(1)}x cheaper`;
+  document.getElementById('cost-spread').textContent = `Median Kalshi bid-ask spread is ${(D.cost.spread * 100).toFixed(1)} cents`;
 })();
 
-/* findings */
+/* findings: every number is read from the data so the text cannot go stale */
 (() => {
-  const t = D.tail['0.2'];
-  document.getElementById('findings').innerHTML = `
-  <div class="note" data-tone="good"><strong>The shape is textbook.</strong>
-  On both venues every bucket below 50% realized less than it was priced, and every bucket
-  above 50% realized more. That is the favorite–longshot signature, monotonic across all
-  ${D.buckets_book.length} buckets.</div>
-
-  <div class="note" data-tone="warn"><strong>It is not yet significant.</strong>
-  Pooling every observation priced under 20%: ${t.expected} wins expected, ${t.observed}
-  observed (z = ${t.z}, p = ${t.p}). The sign is right and consistent, but
-  ${fmt(D.n_games)} games cannot carry the claim. A realistic three-point miscalibration
-  needs roughly 2,200.</div>
-
-  <div class="note"><strong>The two venues price the same.</strong>
-  Mean difference between Kalshi and the de-vigged book is
-  ${(D.edge.mean*100).toFixed(3)} points (t = ${D.edge.t}, p = ${D.edge.p}), and the Brier
-  scores sit within ${Math.abs(D.brier.kalshi - D.brier.book).toFixed(5)} of each other.
-  The preliminary answer is that the bias appears to persist on the exchange to
-  approximately the same degree, which is the interesting outcome, since no bookmaker sets
-  the exchange's line.</div>
-
-  <div class="note"><strong>Pairs are not independent.</strong>
-  Kalshi's two sides sum to 1.00, so the two rows of a game are mirror images. The effective
-  sample is ${fmt(D.n_games)} games, not ${fmt(D.n_obs)} observations, and standard errors
-  have to be computed on that basis.</div>`;
+  const t = D.tail['0.2'], z = D.zpath, neg = z.filter(p => p.z < 0).length;
+  const zs = z.filter(p => p.n >= 100).map(p => p.z), zlo = Math.min(...zs), zhi = Math.max(...zs);
+  const F = [
+    ['Result', 'The bias appears on the exchange', `Teams priced under 20% won ${t.observed} times against ${t.expected} expected. The cumulative z-score has been negative in ${neg} of ${z.length} weeks.`, `z = ${t.z}, p = ${t.p}`],
+    ['Result', 'Both venues price the same way', `Kalshi and the de-vigged sportsbook line differ by ${(Math.abs(D.edge.mean) * 100).toFixed(2)} points on average, with near-identical calibration. The bias carries over to the exchange rather than disappearing.`, `t = ${D.edge.t}, p = ${D.edge.p}`],
+    ['Caveat', 'Significant, but not yet stable', `Once the test had 100 or more longshots, z moved between ${zlo} and ${zhi} week to week. Treat the result as preliminary until the full season is in.`, `${fmt(t.n)} longshot observations so far`],
+    ['Caveat', 'Rows come in mirrored pairs', `Each game contributes two rows whose prices sum to one, so the effective sample is games, not rows, and standard errors must reflect that.`, `${fmt(D.n_games)} games, ${fmt(D.n_obs)} rows`],
+  ];
+  document.getElementById('find').innerHTML = F.map(([tag, h, p, s]) =>
+    `<div class="finding"><span class="tag">${tag}</span><h3>${h}</h3><p>${p}</p><span class="stat">${s}</span></div>`).join('');
 })();
 
-/* provenance */
+/* method */
 (() => {
-  const rf = D.raw_files, tot = Object.values(rf).reduce((a, b) => a + b, 0);
-  document.getElementById('prov').innerHTML = [
-    kpi('raw capture files', fmt(tot), 'append-only, gzipped, immutable'),
-    kpi('1-minute quote bars', fmt(D.tables.kalshi_candles), 'Kalshi bid/ask, reconstructable'),
-    kpi('book quotes', fmt(D.tables.book_quotes), `over ${fmt(D.tables.odds_events)} events`),
-    kpi('teams crosswalked', fmt(D.teams.nfl + D.teams.ncaaf),
-        `${D.teams.nfl} NFL · ${D.teams.ncaaf} NCAAF`)
-  ].join('');
-
-  document.getElementById('quality').innerHTML = `
-  <div class="note" data-tone="good"><strong>Settlement cross-check clean.</strong>
-  Kalshi's own settlement was compared against an independent scores feed on
-  ${fmt(D.agree['True'] || 0)} settled rows. Disagreements: <strong>0</strong>. All
-  ${D.assertions[1]} build assertions pass, including that both closing quotes precede the
-  cutoff and that outcomes sum to exactly one per game.</div>
-
-  <div class="note" data-tone="warn"><strong>${D.excluded_pulled} games excluded: the
-  bookmakers pulled the line.</strong> In these games every book had taken its moneyline
-  off the board before kickoff, so the latest book price was hours or days old rather
-  than a closing line. All of them are extreme longshots that Kalshi was still quoting,
-  which is itself a finding: the exchange keeps pricing exactly the games bookmakers stop
-  pricing. They are left out of every statistic on this page, and the effect holds
-  without them.</div>
-
-  <div class="note"><strong>Matching is deterministic, never fuzzy.</strong>
-  Every game is keyed on an unordered team pair plus the Eastern-time date. A team string
-  that does not resolve through the crosswalk is queued for review, never guessed and never
-  dropped: ${fmt(D.tiers['1'])} matched exactly, ${fmt(D.tiers['3'] || 0)} flagged
-  ambiguous, ${fmt(D.tiers['4'] || 0)} unmatched because only one venue lists them.</div>`;
+  const tot = Object.values(D.raw_files).reduce((a, b) => a + b, 0);
+  const P = [['Raw capture files', fmt(tot), 'Append-only, immutable'],
+    ['One-minute quote bars', fmt(D.tables.kalshi_candles), 'Kalshi bid and ask'],
+    ['Sportsbook quotes', fmt(D.tables.book_quotes), `${fmt(D.tables.odds_events)} priced events`],
+    ['Teams crosswalked', fmt(D.teams.nfl + D.teams.ncaaf), `${D.teams.nfl} NFL, ${D.teams.ncaaf} NCAAF`]];
+  document.getElementById('prov').innerHTML = P.map(([k, v, s]) =>
+    `<div class="card kpi"><span class="label">${k}</span><span class="big" style="font-size:1.5rem">${v}</span><span class="sub">${s}</span></div>`).join('');
+  const agree = D.agree['True'] || 0;
+  const N = [
+    ['Check', 'Settlements verified independently', `Kalshi's settlement was compared with an independent scores feed on ${fmt(agree)} rows. Disagreements: ${fmt(D.agree['False'] || 0)}. All ${D.assertions[1]} build assertions pass.`],
+    ['Rule', 'One closing rule for both venues', `The closing price is the last quote at or before kickoff minus five minutes. Median capture lag: ${D.lag.kalshi} min on Kalshi, ${D.lag.book} min on the book.`],
+    ['Exclusion', `${D.excluded_pulled} games where books pulled the line`, `Every book removed its moneyline before kickoff, all on heavy longshots Kalshi kept quoting. They are left out of every statistic.`],
+    ['Rule', 'Matching is deterministic', `Games are keyed on an unordered team pair and Eastern-time date. Unresolvable names are queued for review, never guessed. ${fmt(D.tiers['1'])} games matched exactly.`],
+  ];
+  document.getElementById('method-notes').innerHTML = N.map(([tag, h, p]) =>
+    `<div class="finding"><span class="tag">${tag}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
+  document.getElementById('foot').innerHTML = [`Generated ${D.generated}`, `Collected ${D.collection.first} to ${D.collection.last}`,
+    'Closing rule: kickoff minus 5 min', `${D.assertions[0]}/${D.assertions[1]} assertions pass`].map(s => `<span>${s}</span>`).join('');
 })();
+
+watch();
 </script>

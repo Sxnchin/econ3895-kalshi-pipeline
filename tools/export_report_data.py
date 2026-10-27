@@ -24,7 +24,7 @@ def main() -> int:
         rows = q("""select league, cast(kalshi_close_price as double), book_implied_devig,
             cast(outcome_win as double), book_implied_raw, cast(kalshi_yes_ask as double),
             cast(kalshi_spread as double), game_uid, cast(kalshi_lag_min as double),
-            cast(book_lag_min as double), kalshi_close_src
+            cast(book_lag_min as double), kalshi_close_src, game_date_et
           from paired_closing where closing_offset_min=5 and outcome_win is not null
             and kalshi_close_price is not null and book_implied_devig is not null
             -- Quality gate: a "close" more than 60 min before the cutoff is not a
@@ -82,6 +82,37 @@ def main() -> int:
                        "p": round(t.pvalue, 3), "n": len(half)}
         out["lag"] = {"kalshi": round(st.median([r[8] for r in rows if r[8] is not None]), 1),
                       "book": round(st.median([r[9] for r in rows if r[9] is not None]), 1)}
+        # ---- progress series for the dashboard ---------------------------
+        # One row per game (rows are mirrored pairs, so take the longshot
+        # side), bucketed by the Monday of its ET week.
+        games = {}
+        for r in rows:
+            g = games.setdefault(r[7], {"league": r[0], "date": r[11], "dog": None})
+            if g["dog"] is None or r[2] < g["dog"][0]:
+                g["dog"] = (r[2], r[3])
+        def monday(d): return d - dt.timedelta(days=d.weekday())
+        weeks = sorted({monday(g["date"]) for g in games.values()})
+        cum = {"ncaaf": 0, "nfl": 0}
+        out["weekly"], out["zpath"] = [], []
+        for w in weeks:
+            wk = [g for g in games.values() if monday(g["date"]) == w]
+            for g in wk: cum[g["league"]] += 1
+            upto = [g["dog"] for g in games.values() if monday(g["date"]) <= w and g["dog"][0] < 0.20]
+            exp = sum(p for p, _ in upto); obs = sum(o for _, o in upto)
+            sd = math.sqrt(sum(p*(1-p) for p, _ in upto)) or 1
+            out["weekly"].append({"week": w.isoformat(),
+                "ncaaf": sum(1 for g in wk if g["league"]=="ncaaf"),
+                "nfl": sum(1 for g in wk if g["league"]=="nfl"),
+                "cum": cum["ncaaf"] + cum["nfl"],
+                "tail": sum(1 for g in wk if g["dog"][0] < 0.20)})
+            out["zpath"].append({"week": w.isoformat(), "n": len(upto),
+                                 "z": round((obs-exp)/sd, 2)})
+        latest = max(g["date"] for g in games.values())
+        out["games_last7"] = sum(1 for g in games.values() if g["date"] > latest - dt.timedelta(days=7))
+        cov = q("""select count(*), sum(case when kalshi_close_price is not null
+                   and book_implied_devig is not null then 1 else 0 end)
+                   from paired_closing where closing_offset_min=5 and outcome_win is not null""")[0]
+        out["coverage"] = {"settled_rows": cov[0], "both_priced": int(cov[1] or 0)}
         out["assertions"] = list(q("""select sum(case when passed then 1 else 0 end),count(*)
             from build_assertions where stage='paired_closing' and built_at_utc=
             (select max(built_at_utc) from build_assertions where stage='paired_closing')""")[0])

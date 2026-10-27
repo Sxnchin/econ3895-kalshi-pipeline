@@ -42,8 +42,16 @@ st.markdown("""
   #MainMenu, footer, header { visibility: hidden; }
   .stAppDeployButton { display: none; }
   .block-container { padding: 0 !important; max-width: 100% !important; }
-  [data-testid="stAppViewContainer"] { background: #0b0b0d; }
+  [data-testid="stAppViewContainer"] { background: #09090b; }
   [data-testid="stSidebar"] { display: none; }
+  /* The report scrolls inside its own iframe, sized to the viewport. A tall
+     fixed-height iframe scrolled by the outer page breaks the report's sticky
+     sidebar and its section links, which scroll the iframe's own window. */
+  html, body, [data-testid="stApp"], [data-testid="stAppViewContainer"],
+  [data-testid="stMain"], section.main { overflow: hidden !important; }
+  .block-container > div, [data-testid="stVerticalBlock"] { gap: 0 !important; }
+  iframe { display: block; width: 100% !important; height: 100vh !important; border: 0; }
+  [data-testid="stElementContainer"]:has(> .stMarkdown) { display: none; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -55,4 +63,4 @@ if not REPORT.exists():
     )
     st.stop()
 
-components.html(REPORT.read_text(encoding="utf-8"), height=4200, scrolling=True)
+components.html(REPORT.read_text(encoding="utf-8"), height=900, scrolling=True)
